@@ -1,0 +1,26 @@
+DesktopLocation 0 ~/Desktop ~/Desktop Desktop
+DocumentsLocation 1 ~/Documents ~/Documents Documents
+FontsLocation 2 ~/.local/share/fonts ~/.local/share/fonts|~/.fonts|file:///usr/local/share/fonts|file:///usr/share/fonts Fonts
+ApplicationsLocation 3 ~/.local/share/applications ~/.local/share/applications|file:///usr/local/share/applications|file:///usr/share/applications Applications
+MusicLocation 4 ~/Music ~/Music Music
+MoviesLocation 5 ~/Videos ~/Videos Movies
+PicturesLocation 6 ~/Pictures ~/Pictures Pictures
+TempLocation 7 file:///tmp file:///tmp Temporary Directory
+HomeLocation 8 ~ ~ Home
+GenericDataLocation 11 ~/.local/share ~/.local/share|file:///usr/local/share|file:///usr/share Shared Data
+ConfigLocation 13 ~/.config ~/.config|file:///etc/xdg Configuration
+DownloadLocation 14 ~/Downloads ~/Downloads Downloads
+GenericCacheLocation 15 ~/.cache ~/.cache Shared Cache
+GenericConfigLocation 16 ~/.config ~/.config|file:///etc/xdg Shared Configuration
+PublicShareLocation 19 ~/Public ~/Public Public
+TemplatesLocation 20 ~/Templates ~/Templates Templates
+GenericStateLocation 22 ~/.local/state ~/.local/state Shared State
+AppLocalDataLocation 9 Application Data
+CacheLocation 10 Cache
+RuntimeLocation 12 Runtime
+AppDataLocation 17 Application Configuration
+AppConfigLocation 18 Application Configuration
+StateLocation 21 State
+0,1,[],[]
+file:///usr/bin/sh||file:///usr/bin/sh|file:///usr/bin/sh||
+;~/;file:///usr/share/applications;;file:///usr/share/applications;

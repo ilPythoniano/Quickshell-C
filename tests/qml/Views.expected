@@ -1,0 +1,43 @@
+row: r0@0,0 r1@12,0 r2@25,0 @0,0 tail@39,0 44 44 3 r1 null
+row1: r0@0,0 @0,0 tail@39,0 1
+col: a0@0,0 b1@0,4 c2@0,8 @0,0 +0a0 +1b1 +2c2
+col-set: z0@0,0 b1@0,0 @0,0 -2c2 -1b1 -0a0 +0z0 +1b1
+lm: one0!@0,0 two1@0,3 @0,0 2 one 2
+lm-ins: zero0@0,0 one1!@0,0 two2@0,3 three3!@0,0 @0,0 4
+lm-set: 20 40
+lm-get: TWO2
+lm-write: 50 100
+lm-move: one0!@0,0 TWO1@0,3 zero2@0,0 three3!@0,0 @0,0
+lm-rem: one0!@0,0 zero1@0,0 three2!@0,0 @0,0
+lm-clear: 0 0
+ld1: 33 44 33 7 1 1
+ld1b: 60 60
+ld2: 100 50 0
+ld3: null 0 0
+ld3on: 5 1 loaded
+ld3off: null 0 5
+ld4: 12 13 12
+ld5: true true
+fl: -5 true false 0 0.1 0.33 true 1
+fl-mid: -450 false 0.45
+fl-end: true 0.9
+lv: 50 1285 -15 -15 0 d0 0 -15 1245 true
+lv-cur: d2 true false 1 d1
+lv-30: 750 750 null 1285
+lv-30c: 710
+lv-30e: 670
+lv-end: 1170 true 1225
+lv-beg: -15 true
+lv-2: 2 85 -15 0
+lv2: 10 136 0 33
+lv2-ins: 4 i3 new 50
+lv2-rem: 3 i3 40
+lv2-remcur: 3 i4
+lv2-clr: 0 -1 null 0
+lvh: 60 30 -1
+lvb: -100 -10 -30 -30 30
+lve: 0 -1 null 0
+gv: 280 30 40 20 0 5
+gv-15: 190 200
+gv-down: 3
+gv-right: 4

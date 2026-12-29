@@ -1,0 +1,46 @@
+log completed 0 0, status 2, count 12, folder <F>, status 1
+enums 0,1,2,3,4,0,1,2
+defaults [["*"],true,true,false,false,true,false,false,1,false,true,"",1]
+bare folder set true file:///
+dflt 12 s1 p=<UP> f=<F>: B.TXT Zdir/ [x].dat a.txt c.tar.gz linkdir/ linkfile noext per%cent#x.md sub/ with space.txt è.txt
+first 12 s1 p=<UP> f=<F>: Zdir/ linkdir/ sub/ B.TXT [x].dat a.txt c.tar.gz linkfile noext per%cent#x.md with space.txt è.txt
+rev 12 s1 p=<UP> f=<F>: sub/ linkdir/ Zdir/ è.txt with space.txt per%cent#x.md noext linkfile c.tar.gz a.txt [x].dat B.TXT
+icase 12 s1 p=<UP> f=<F>: [x].dat a.txt B.TXT c.tar.gz linkdir/ linkfile noext per%cent#x.md sub/ with space.txt Zdir/ è.txt
+size 9 s1 p=<UP> f=<F>: B.TXT with space.txt noext c.tar.gz a.txt linkfile per%cent#x.md è.txt [x].dat
+type 12 s1 p=<UP> f=<F>: Zdir/ linkdir/ linkfile noext sub/ B.TXT [x].dat c.tar.gz per%cent#x.md a.txt with space.txt è.txt
+hidden 13 s1 p=<UP> f=<F>: .hidden B.TXT Zdir/ [x].dat a.txt c.tar.gz linkdir/ linkfile noext per%cent#x.md sub/ with space.txt è.txt
+dots 14 s1 p=<UP> f=<F>: ./ ../ B.TXT Zdir/ [x].dat a.txt c.tar.gz linkdir/ linkfile noext per%cent#x.md sub/ with space.txt è.txt
+rooted 13 s1 p=<UP> f=<F>: ./ B.TXT Zdir/ [x].dat a.txt c.tar.gz linkdir/ linkfile noext per%cent#x.md sub/ with space.txt è.txt
+filt 6 s1 p=<UP> f=<F>: Zdir/ a.txt linkdir/ sub/ with space.txt è.txt
+filt2 6 s1 p=<UP> f=<F>: B.TXT a.txt c.tar.gz noext with space.txt è.txt
+filt3 4 s1 p=<UP> f=<F>: B.TXT [x].dat per%cent#x.md è.txt
+dirsOnly 3 s1 p=<UP> f=<F>: Zdir/ linkdir/ sub/
+none 0 s1 p=<UP> f=<F>: 
+slash 3 s1 p=<F> f=<F>/sub/: ./ ../ inner.txt
+fallback 1 true true, 1 true true
+root parent [] true
+.hidden |  | hidden | 4 | <F>/.hidden
+B.TXT | B | TXT | 10 | <F>/B.TXT
+Zdir | Zdir |  | - | <F>/Zdir
+[x].dat | [x] | dat | 0 | <F>/%5Bx%5D.dat
+a.txt | a | txt | 3 | <F>/a.txt
+c.tar.gz | c | tar.gz | 5 | <F>/c.tar.gz
+linkdir | linkdir |  | - | <F>/linkdir
+linkfile | linkfile |  | 3 | <F>/linkfile
+noext | noext |  | 6 | <F>/noext
+per%cent#x.md | per%cent#x | md | 2 | <F>/per%25cent%23x.md
+sub | sub |  | - | <F>/sub
+with space.txt | with space | txt | 7 | <F>/with space.txt
+è.txt | è | txt | 1 | <F>/è.txt
+. | <P>/. |  | 
+.. | <P>/.. |  | .
+slash path <P>/sub/inner.txt <F>/sub/inner.txt
+rep 1 0|a.txt|<P>/a.txt|<F>/a.txt|a|txt|3|false|object|true|number
+get undefined undefined undefined undefined false false
+indexOf 3,-1,9,-1,-1,3
+log2 status 2, status 1
+dflt 12 s1: è.txt with space.txt sub/ per%cent#x.md noext linkfile linkdir/ c.tar.gz a.txt [x].dat Zdir/ B.TXT
+first 13 s1: Zdir/ linkdir/ sub/ .hidden B.TXT [x].dat a.txt c.tar.gz linkfile noext per%cent#x.md with space.txt è.txt
+filt 12 s1: B.TXT Zdir/ [x].dat a.txt c.tar.gz linkdir/ linkfile noext per%cent#x.md sub/ with space.txt è.txt
+size 1 s1: inner.txt
+icase 0 s0: 

@@ -1,0 +1,15 @@
+visibility 2 true
+1280x720 HEADLESS-1 1280 0 2 2 1 6.500,18.750 131.500,93.750 128.199,87.633 false 2
+fullscreen true 640 720
+fullscreen false 1280 720
+visibility 5 true
+5 1280
+visibility 2 true
+closing
+true
+closing
+visibility 0 false
+false 0
+visibility 2 true
+true 2
+visibility 0 false

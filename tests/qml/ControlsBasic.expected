@@ -1,0 +1,18 @@
+button implicitWidth=80 implicitHeight=24 padding=4 leftPadding=4 spacing=6 checked=false down=false flat=false highlighted=false contentItem.x=4 contentItem.width=72 background.width=80 background.height=24
+button2 leftPadding=20 topPadding=4 availableWidth=176 availableHeight=42 contentItem.x=20 contentItem.width=176 contentItem.height=42 contentItem.font.pixelSize=20 background.width=200
+custom implicitWidth=208 implicitHeight=48 contentItem.width=200 background.width=208 background.height=48
+click n=1
+click2 checked=true
+toggle checked=false
+check implicitWidth=59.56 implicitHeight=27 checked=false checkState=0 tristate=false indicator.width=14 indicator.x=6 indicator.y=6.5
+check on checked=true checkState=2
+tri implicitWidth=32 checked=false checkState=1
+tri next checked=true checkState=2
+tri next checked=false checkState=0
+slider implicitWidth=160 implicitHeight=13 position=0.4 visualPosition=0.4 handle.x=80 handle.y=0 background.width=213 background.height=5 background.y=4 horizontal=true
+vertical implicitWidth=13 implicitHeight=160 visualPosition=1 handle.y=147 background.x=4
+increase value=0.5
+still bound value=0
+decrease value=0
+bar orientation=2 size=0.25 position=0.38 x=90 width=10 height=100 implicitWidth=10 visualSize=0.25 visualPosition=0.38 policy=0
+enums 2 2 true

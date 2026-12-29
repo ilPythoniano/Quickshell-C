@@ -1,0 +1,31 @@
+start 4 1
+count 4 4 0 0
+shown a00 b11 c22 d33
+moved b10 c21 a02 d33 | b0 c1 a2 d3
+log: items-0x1m+2x1m
+moved2 a00 d31 b12 c23
+log: items-2x2m+0x2m
+sel 2 a00 d31s b12s c23 items,selected
+log: sel+0x2
+sel 3 a0 d1 b2
+log: sel+0x1
+grown f00 a11s d42s b23s c34 e55
+log: items+4x1,items+0x1
+set f00 A11s d42s b23s c34 e55
+source moved A00s d41s b12s c23 f34 e55 A0 d1 b2 c3 f4 e5
+log: items-0x1m+4x1m
+source moved2 b00s c11 f22 A33s d44s e55
+source removed b00s c11 A22s d33s e44
+log: items-2x1
+later: 
+removed d30s e41 n2 src 5
+log: items-0x1,items-0x1,items-0x1
+back b00s A21s d32s e43
+filter 3 3
+create b 1
+inserted 5 new true
+list 3 60 000
+dead A b c e f
+list2 2 40 20 11
+replaced 0 0 0
+list3 2 40 y

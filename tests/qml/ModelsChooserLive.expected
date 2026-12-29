@@ -1,0 +1,18 @@
+start | A01#new,A12#new,B23#new | n1#new,n*#new,nul | A01#new,A12#new,B23#new | A01#new,A12#new,B23#new | A01#new,A12#new,B23#new | A01#new,A12#new,B23#new
+n | A01#old,A15#old,B23#old | n1#old,n*#old,nul | A01#old,A15#old,B23#old | A01#old,A15#old,B23#old | A01#old,A15#old,B23#old | A01#old,A15#old,B23#old
+a->b | B01#new,A15#old,B23#old | nul,n*#old,nul | B01#new,A15#old,B23#old | B01#new,A15#old,B23#old | B01#new,A15#old,B23#old | B01#new,A15#old,B23#old
+b->a | B01#old,A15#old,A28#new | nul,n*#old,n*#new | B01#old,A15#old,A28#new | B01#old,A15#old,A28#new | B01#old,A15#old,A28#new | B01#old,A15#old,A28#new
+none | B01#old,A15#old,nul | nul,n*#old,nul | B01#old,A15#old,nul | B01#old,A15#old,nul | B01#old,A15#old,nul | B01#old,A15#old,nul
+back | B01#old,A15#old,B28#new | nul,n*#old,nul | B01#old,A15#old,B28#new | B01#old,A15#old,B28#new | B01#old,A15#old,B28#new | B01#old,A15#old,B28#new
+get | B01#old,B15#new,B28#old | nul,nul,nul | B01#old,B15#new,B28#old | B01#old,B15#new,B28#old | B01#old,B15#new,B28#old | B01#old,B15#new,B28#old
+-0,+0,-2,+2,-2,+2,-1,+1
+role | B01#old,B15#old,B28#old | nul,nul,nul | B01#old,B15#old,B28#old | B01#old,B15#old,B28#old | B01#old,B15#old,B28#old | B01#old,B15#old,B28#old
+role back | B01#old,B15#old,B28#old | nul,nul,nul | B01#old,B15#old,B28#old | B01#old,B15#old,B28#old | B01#old,B15#old,B28#old | B01#old,B15#old,B28#old
+
+busy 22B01
+gone true
+pv A01
+ok
+other1,other2
+pv b 
+pv all A12,B01,B23

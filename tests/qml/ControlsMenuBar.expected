@@ -1,0 +1,24 @@
+at 3 3 false
+98.609375 27 27 0 0 2 false false 98.609375 27 0 20 0 true
+empty 0 20 0 -1 null
+&File 0 0 31.796875 27 27 6 6 0 false true true true false 20 20 false
+Edit 31.796875 0 33.3125 27 27 6 6 0 false true true true false 20 20 false
+own 65.109375 0 33.5 27 27 6 6 0 false true false true false 20 20 false
+Lone 0 0 38.984375 27 27 6 6 0 false true false false false 20 20 false
+true 0 26 0 true false 200
+true true null null 3
+given true one 35 1 f 0 true
+add 4 4 true true
+insert 5 Zero Zero 0
+take 4 Zero 0
+remove 3 3
+null 3
+Other
+open true true 0 false false 0 27 -1
+triggered true 0 true 27
+other false true false true
+again false false true
+third true true
+end false 0 false
+true 1
+true 2

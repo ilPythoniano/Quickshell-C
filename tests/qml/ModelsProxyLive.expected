@@ -1,0 +1,18 @@
+a: B2:01,é:11,a:22,b10:33,b1:43 sel  cur -1
+5,1,true,3,true,false,false
+sel: B2:01,é:11,a:22,b10:33,b1:43 sel 2,4 cur 2
+sp: b10:00,B2:11,é:21,a:32,b1:43 sel 3,4 cur 3
+app: b10:00,B2:11,é:21,new:31,a:42,b1:53 sel 4,5 cur 4
+rem: b10:00,é:11,new:21,a:32,b1:43 sel 3,4 cur 3
+mv: b10:00,é:11,new:21,a:32,b1:43 sel 3,4 cur 3
+ren: b10:00,é:11,new:21,a:32,ren:43 sel 3,4 cur 3
+ins0: b10:00,i0:11,é:21,new:31,a:42,ren:53 sel 4,5 cur 4
+filter: b10:00,é:11,new:21,a:32 sel 3 cur 3
+comes: b10:00,i0:11,é:21,new:31,a:42 sel 4 cur 4
+goes: b10:00,i0:11,é:21,new:31 sel  cur 3
+all: b10:00,i0:11,é:21,new:31,a:42,ren:53 sel  cur 3
+desc: ren:03,a:12,new:21,é:31,i0:41,b10:50 sel  cur 2
+write: a:02,new:11,é:21,i0:31,b10:40,ren:5-5 sel  cur 1
+1,2,1,-5,0,1
+static: a:02,new:11,é:21,i0:399,b10:40,ren:5-5 sel  cur 1
+clr:  sel  cur -1

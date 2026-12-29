@@ -1,0 +1,75 @@
+te0: "one\ntwo words\nthree" c=0 s=0,0 '' len=19 u=false r=false
+te: [53.0625,45,53.0625,45,3,10.796875]
+te.c: 12.02,15,1,15
+te.at: [4,13,19]
+te.app: "one\ntwo words\nthree\nfour" c=6 s=6,6 '' len=24 u=true r=false
+te.ins: "zero\none\ntwo words\nthree\nfour" c=11 s=11,11 '' len=29 u=true r=false
+te.lc: 5
+te.undo: "one\ntwo words\nthree\nfour" c=0 s=0,0 '' len=24 u=true r=true
+te.undo2: "one\ntwo words\nthree" c=0 s=0,0 '' len=19 u=false r=true
+te.redo: "one\ntwo words\nthree\nfour" c=24 s=24,24 '' len=24 u=true r=true
+te.sel: "one\ntwo words\nthree\nfour" c=6 s=1,6 'ne
+tw' len=24 u=true r=true
+te.word: "one\ntwo words\nthree\nfour" c=7 s=4,7 'two' len=24 u=true r=true
+te.mcs: "one\ntwo words\nthree\nfour" c=0 s=0,4 'one
+' len=24 u=true r=true
+te.rem: "onwo words\nthree\nfour" c=0 s=0,2 'on' len=21 u=true r=false
+te.set: "new" c=0 s=0,0 '' len=3 u=false r=false
+te.gt: ne
+te.insel: "nQew" c=4 s=0,4 'nQew' len=4 u=true r=false
+te.clr: "" c=0 s=0,0 '' len=0 u=true r=false
+te.w: [83.046875,30,52.75,30,2,30]
+te.wc: 23.63,0,1,15
+te.tm: ["47.03,4,1,15",53,53]
+tr: [13,69.9375,1,15]
+tr.get: bold and
+tr.link: x
+tr.sel: and
+tr.html: true
+ri.text: "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><meta charset=\"utf-8\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\nhr { height: 1px; border-width: 0; }\nli.unchecked::marker { content: \"\\2610\"; }\nli.checked::marker { content: \"\\2612\"; }\n</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-weight:700;\">bold</span> and <a href=\"x\"><span style=\" text-decoration: underline; color:#0000ff;\">link</span></a></p></body></html>"
+ri.fmt: "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><meta charset=\"utf-8\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\nhr { height: 1px; border-width: 0; }\nli.unchecked::marker { content: \"\\2610\"; }\nli.checked::marker { content: \"\\2612\"; }\n</style></head><body>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><!--StartFragment--><span style=\" font-weight:700;\">bold</span> an<!--EndFragment--></p></body></html>"
+ri.fmt2: "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><meta charset=\"utf-8\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\nhr { height: 1px; border-width: 0; }\nli.unchecked::marker { content: \"\\2610\"; }\nli.checked::marker { content: \"\\2612\"; }\n</style></head><body>\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><!--StartFragment--><a href=\"x\"><span style=\" text-decoration: underline; color:#0000ff;\">link</span></a><!--EndFragment--></p></body></html>"
+r2.text: "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><meta charset=\"utf-8\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\nhr { height: 1px; border-width: 0; }\nli.unchecked::marker { content: \"\\2610\"; }\nli.checked::marker { content: \"\\2612\"; }\n</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">one</p>\n<p align=\"center\" style=\" margin-top:12px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">two<br />tre <span style=\" font-style:italic;\">it</span> <span style=\" text-decoration: underline;\">u</span></p>\n<ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\">\n<li style=\" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">a</li>\n<li style=\" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">b</li></ul></body></html>"
+r2.plain: "one two tre it u a b"
+r2: [20,5,46.703125,99]
+r2.sel: "e t"
+ri.ins: ["boZZld and link",15,0]
+ri.ins2: qboZZld and link
+ri.un: ["bold and link",69.9375,"x","\"<!DOCTYPE HTML PUBLIC \\\"-//W3C//DTD HTML 4.0//EN\\\" \\\"http://www.w3.org/TR/REC-html40/strict.dtd\\\">\\n<html><head><meta name=\\\"qrichtext\\\" content=\\\"1\\\" /><meta charset=\\\"utf-8\\\" /><style type=\\\"text/css\\\">\\np, li { white-space: pre-wrap; }\\nhr { height: 1px; border-width: 0; }\\nli.unchecked::marker { content: \\\"\\\\2610\\\"; }\\nli.checked::marker { content: \\\"\\\\2612\\\"; }\\n</style></head><body style=\\\" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;\\\">\\n<p style=\\\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\\\"><span style=\\\" font-weight:700;\\\">bold</span> and <a href=\\\"x\\\"><span style=\\\" text-decoration: underline; color:#0000ff;\\\">link</span></a></p></body></html>\""]
+ri.app: ["bold and link x",2]
+ap: "a < b" c=0 s=0,0 '' len=5 u=false r=false
+ap.fmt: a <
+au: ["<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n<html><head><meta name=\"qrichtext\" content=\"1\" /><meta charset=\"utf-8\" /><style type=\"text/css\">\np, li { white-space: pre-wrap; }\nhr { height: 1px; border-width: 0; }\nli.unchecked::marker { content: \"\\2610\"; }\nli.checked::marker { content: \"\\2612\"; }\n</style></head><body style=\" font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;\">\n<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">a <span style=\" font-weight:700;\">b</span></p></body></html>",3,"a b",true]
+au.ins: ["ia b",4]
+md: ["# T\n\nhello **b** [l](http://q)\n\n",11,"T hello b l",2,50,40.34375]
+md.fmt: "# T\n\nhello **b** [l](http://q)\n\n"
+md.pl: # T
+
+hello **b** [l](http://q)
+
+
+tb: ["0,0,1,15","6.52,0,1,15","80,0,1,15","86.7,0,1,15","0,15,1,15","80,15,1,15","86.06,15,1,15"]
+tb.w: [86.703125,80]
+tb30: ["0,0,1,15","6.52,0,1,15","30,0,1,15","36.7,0,1,15","0,15,1,15","30,15,1,15","36.06,15,1,15"]
+tb-3: -3
+w: [5,52.75,52.75,75,140.203125,79]
+w.p: ["2,2,1,15","26.34,2,1,15","29.34,2,1,15","53.75,2,1,15","2,17,1,15","30.3,17,1,15","33.3,17,1,15","28.5,32,1,15","2,47,1,15","28.06,47,1,15","2,62,1,15","42.58,62,1,15"]
+w.at: [10,11,25,40]
+tm: [29.28125,25,29.28125,25,15.796875,"5,5,1,15"]
+tm0: [10,15,10,15]
+fx: [6.703125,30,6.703125,30,"46.7,25,1,15","53.3,40,1,15",35.796875,3,0,0,4]
+hh: ["0,-40,1,15",-29.203125,6]
+log: ["cs","lc","tc","cs","lc","tc","cs","lc","tc","cs","lc","tc"]
+fx.enum: [0,1,2,3]
+nl: "a\nb\nc\nd e" c=0 s=0,0 '' len=9 u=false r=false
+app0: "x\n" c=0 s=0,0 '' len=2 u=true r=false
+appk: "k" c=1 s=1,1 '' len=1 u=true r=false
+ro: "k\nr" c=3 s=3,3 '' len=3 u=true r=false
+roc: "" c=0 s=0,0 '' len=0 u=true r=false
+ro: [false,false,false]
+ro.w: "hello wide" c=10 s=6,10 'wide' len=10 u=false r=false
+ro.off: "hello wide" c=10 s=10,10 '' len=10 u=false r=false
+ro.kb: true
+ro.kb2: false
+merge: "ab" c=1 s=1,1 '' len=2 u=false r=true
+merge rm: "acd" c=2 s=2,2 '' len=3 u=true r=true

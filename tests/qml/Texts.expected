@@ -1,0 +1,64 @@
+def: iw=57.86 ih=15 w=57.86 h=15 cw=57.86 ch=15 pw=57.86 bl=10.8 lc=1 tr=false
+empty: iw=0 ih=15 w=0 h=15 cw=0 ch=15 pw=0 bl=10.8 lc=1 tr=false
+emptypad: iw=12 ih=25 w=12 h=25 cw=0 ch=15 pw=0 bl=15.8 lc=1 tr=false
+bottom: iw=27.56 ih=18 w=27.56 h=50 cw=27.56 ch=15 pw=27.56 bl=45.8 lc=1 tr=false
+vc: iw=33.2 ih=18 w=33.2 h=51 cw=33.2 ch=18 pw=33.2 bl=30 lc=1 tr=false
+wrapml: iw=165.44 ih=30 w=80 h=30 cw=71.14 ch=30 pw=71.14 bl=10.8 lc=2 tr=true
+elide0: iw=105.05 ih=15 w=60 h=15 cw=59.56 ch=15 pw=59.56 bl=10.8 lc=1 tr=true
+lh: iw=6.7 ih=67.5 w=6.7 h=67.5 cw=6.7 ch=67.5 pw=6.7 bl=10.8 lc=3 tr=false
+rich: iw=54.98 ih=30 w=54.98 h=30 cw=54.98 ch=30 pw=54.98 bl=10.8 lc=1 tr=false
+lhfix: iw=6.7 ih=90 w=6.7 h=90 cw=6.7 ch=90 pw=6.7 bl=10.8 lc=3 tr=false
+vfit: iw=171.48 ih=48 w=200 h=30 cw=107.17 ch=30 pw=107.17 bl=22.5 lc=1 tr=false
+widthOnly: iw=105.05 ih=15 w=60 h=15 cw=105.05 ch=15 pw=105.05 bl=10.8 lc=1 tr=false
+font Sans Serif|12|9|400|false
+fi 25|18.75|FreeSans|400|false|false|Regular
+fam DejaVu Sans|16|12
+alR: iw=56.7 ih=30 w=100 h=30 cw=56.7 ch=30 pw=56.7 bl=10.8 lc=2 tr=false
+alC: iw=56.7 ih=30 w=56.7 h=30 cw=56.7 ch=30 pw=56.7 bl=10.8 lc=2 tr=false
+just: iw=165.44 ih=30 w=90 h=30 cw=90 ch=30 pw=90 bl=10.8 lc=2 tr=false
+left: iw=105.05 ih=15 w=70 h=15 cw=67.95 ch=15 pw=67.95 bl=10.8 lc=1 tr=true
+hfit: iw=262.8 ih=36 w=90 h=36 cw=87.5 ch=12 pw=87.5 bl=9 lc=1 tr=false
+fitwrap: iw=466.08 ih=240 w=90 h=60 cw=69.56 ch=60 pw=69.56 bl=14.39 lc=3 tr=false
+fitml: iw=233 ih=72 w=90 h=72 cw=82.44 ch=9 pw=82.44 bl=6.3 lc=1 tr=false
+styled: iw=90.61 ih=15 w=90.61 h=15 cw=90.61 ch=15 pw=90.61 bl=10.8 lc=1 tr=false
+md: iw=135.14 ih=15 w=135.14 h=15 cw=135.14 ch=15 pw=135.14 bl=10.8 lc=1 tr=false
+richw: iw=169.47 ih=45 w=90 h=45 cw=90 ch=45 pw=90 bl=10.8 lc=1 tr=false
+max: iw=6.7 ih=30 w=6.7 h=30 cw=6.7 ch=30 pw=6.7 bl=10.8 lc=2 tr=true
+any: iw=94.17 ih=30 w=50 h=30 cw=47.39 ch=30 pw=47.39 bl=10.8 lc=2 tr=false
+w0: iw=52.41 ih=15 w=0 h=15 cw=52.41 ch=15 pw=52.41 bl=10.8 lc=1 tr=false
+rtl: iw=26.48 ih=15 w=100 h=15 cw=26.48 ch=15 pw=26.48 bl=10.8 lc=1 tr=false
+bold: iw=65.22 ih=15 w=65.22 h=15 cw=65.22 ch=15 pw=65.22 bl=10.8 lc=1 tr=false
+spc: iw=84.86 ih=15 w=84.86 h=15 cw=84.86 ch=15 pw=84.86 bl=10.8 lc=1 tr=false
+pt: iw=72 ih=16 w=72 h=16 cw=72 ch=16 pw=72 bl=11.69 lc=1 tr=false
+copy: iw=72 ih=16 w=72 h=16 cw=72 ch=16 pw=72 bl=11.69 lc=1 tr=false
+h0: iw=105.05 ih=30 w=60 h=5 cw=59.56 ch=15 pw=59.56 bl=10.8 lc=1 tr=true
+elmlnw: iw=105.05 ih=30 w=60 h=30 cw=105.05 ch=30 pw=105.05 bl=10.8 lc=2 tr=false
+pads: iw=71.86 ih=19 w=50 h=19 cw=34.72 ch=15 pw=34.72 bl=10.8 lc=1 tr=true
+fam: iw=93.3 ih=14 w=93.3 h=14 cw=93.3 ch=14 pw=93.3 bl=11.19 lc=1 tr=false
+anch: iw=105.05 ih=30 w=70 h=40 cw=52.41 ch=30 pw=52.41 bl=15.8 lc=2 tr=false
+autohtml: iw=47.59 ih=30 w=47.59 h=30 cw=47.59 ch=30 pw=47.59 bl=10.8 lc=2 tr=false
+nl: iw=6.52 ih=30 w=6.52 h=30 cw=6.52 ch=15 pw=6.52 bl=10.8 lc=1 tr=false
+under: iw=27.56 ih=15 w=27.56 h=15 cw=27.56 ch=15 pw=27.56 bl=10.8 lc=1 tr=false
+nl2: iw=6.52 ih=45 w=6.52 h=45 cw=6.52 ch=30 pw=6.52 bl=10.8 lc=2 tr=false
+nl3: iw=6.7 ih=45 w=6.7 h=90 cw=6.7 ch=30 pw=6.7 bl=70.8 lc=2 tr=false
+w0wrap: iw=52.41 ih=15 w=0 h=15 cw=52.41 ch=15 pw=52.41 bl=10.8 lc=1 tr=false
+rw1: iw=54.98 ih=15 w=90 h=15 cw=90 ch=15 pw=90 bl=10.8 lc=1 tr=false
+rw2: iw=109.08 ih=15 w=60 h=15 cw=109.08 ch=15 pw=109.08 bl=10.8 lc=1 tr=false
+rw3: iw=52.41 ih=30 w=90 h=30 cw=90 ch=30 pw=90 bl=10.8 lc=1 tr=false
+elwrap: iw=139.73 ih=45 w=60 h=45 cw=52.41 ch=45 pw=52.41 bl=10.8 lc=3 tr=false
+elword: iw=94.17 ih=15 w=60 h=15 cw=55.55 ch=15 pw=55.55 bl=10.8 lc=1 tr=true
+mlhard: iw=105.05 ih=30 w=60 h=30 cw=105.05 ch=30 pw=105.05 bl=10.8 lc=2 tr=false
+mlh: iw=105.05 ih=30 w=60 h=40 cw=105.05 ch=30 pw=105.05 bl=10.8 lc=2 tr=false
+rel: iw=139.73 ih=45 w=60 h=45 cw=60 ch=45 pw=60 bl=10.8 lc=1 tr=false
+md2: iw=50.73 ih=50 w=200 h=50 cw=200 ch=50 pw=200 bl=21.59 lc=1 tr=false
+rfit: iw=216.63 ih=36 w=60 h=20 cw=216.63 ch=36 pw=216.63 bl=27 lc=1 tr=false
+ralign: iw=31.98 ih=17 w=100 h=40 cw=31.98 ch=17 pw=31.98 bl=12.59 lc=1 tr=false
+w0r: iw=54.98 ih=30 w=0 h=30 cw=31.59 ch=30 pw=31.59 bl=10.8 lc=1 tr=false
+nlb: iw=0 ih=30 w=0 h=30 cw=0 ch=15 pw=0 bl=10.8 lc=1 tr=false
+ha 2/2 2/2 1/1 pad 10,0,4
+fonts 12|9|700|true|false 13|10|600|true|true 13|10|600|true|true 14|10.5|700|true|false
+defaults 2 0 3 2147483647 1 0 32 0 0 12 12 0 #000000 #0000ff #000000 0 0 true 
+link x:y||
+live 27.56 70.38 70.38 80.38 76.75 2 30 47.56 1 15 70.38 0 15 21 3
+fm: h=20.39 a=15.3 d=5.09 l=0 ls=20.39 mxw=38 xh=8.91 ul=3 ol=16.3 st=5.1 lw=1 adv=37.61 br=1,-15.3,37,20.39 el=Hello…
+tm 57.86 -10.8 14.39 Hello … 14.39

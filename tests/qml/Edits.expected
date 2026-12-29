@@ -1,0 +1,101 @@
+a0: "hello wide world" c=16 s=16,16 '' len=16 u=false r=false
+a.iw: 84
+a.ih: 15
+a.cw: 83.046875
+a.ch: 15
+a.crect: 83,0,1,15
+a.base: 10.796875
+a.p2r0: 0,0,1,15
+a.p2r3: 15.4,0,1,15
+a.pAt: [0,4,4,16]
+a.sel: "hello wide world" c=7 s=2,7 'llo w' len=16 u=false r=false
+a.sel rev: "hello wide world" c=2 s=2,7 'llo w' len=16 u=false r=false
+a.ins: "helXXlo wide world" c=2 s=2,9 'lXXlo w' len=18 u=true r=false
+a.undo: "hello wide world" c=2 s=2,7 'llo w' len=16 u=false r=true
+a.undo2: "hello wide world" c=2 s=2,7 'llo w' len=16 u=false r=true
+a.redo: "helXXlo wide world" c=2 s=2,9 'lXXlo w' len=18 u=true r=false
+a.rem: "XXlo wide world" c=0 s=0,6 'XXlo w' len=15 u=true r=false
+a.undo3: "helXXlo wide world" c=2 s=2,9 'lXXlo w' len=18 u=true r=true
+a.word: "helXXlo wide world" c=7 s=0,7 'helXXlo' len=18 u=true r=true
+a.desel: "helXXlo wide world" c=7 s=7,7 '' len=18 u=true r=true
+a.all: "helXXlo wide world" c=18 s=0,18 'helXXlo wide world' len=18 u=true r=true
+a.cp: "helXXlo wide world" c=3 s=3,3 '' len=18 u=true r=true
+a.mcs: "helXXlo wide world" c=9 s=3,9 'XXlo w' len=18 u=true r=true
+a.mcsw: "helXXlo wide world" c=8 s=0,8 'helXXlo ' len=18 u=true r=true
+a.mcsw2: "helXXlo wide world" c=7 s=0,7 'helXXlo' len=18 u=true r=true
+a.set: "short" c=5 s=5,5 '' len=5 u=false r=false
+a.clear: "" c=0 s=0,0 '' len=0 u=true r=false
+a.undo4: "short" c=5 s=5,5 '' len=5 u=false r=true
+a.getText: ho
+a.getText rev: ho
+a.rtl: false
+a.emoji: "a😀b" c=4 s=4,4 '' len=4 u=false r=false
+a.mid: 2
+a.em rect: 18.5,0,1,15
+a.neg: "a😀b" c=2 s=2,2 '' len=4 u=false r=false
+a.big: "a😀b" c=2 s=2,2 '' len=4 u=false r=false
+a.nl: "l1\nl2" c=5 s=5,5 '' len=5 u=false r=false
+a.nl disp: l1
+l2
+b0: "hello wide world" c=16 s=16,16 '' len=16 u=false r=false
+b: [90,21,83.046875,60,3]
+b.crect: 57,3,1,15
+b.crect end: 57,3,1,15
+b.crect 0: 3,3,1,15
+b.right hi: 57,3,1,15
+b.center hi: 34.5,3,1,15
+b.vc: 34.5,22.5,1,15
+b.vb: 34.5,42,1,15
+b.base: 52.796875
+c.disp: ●●●●●●
+c.char: ●
+c.delay: 0
+c.disp2: ●●●●●●●
+c: "secretz" c=7 s=7,7 '' len=7 u=true r=false
+c.sel: "secretz" c=3 s=0,3 'sec' len=7 u=true r=false
+log: ["edited","changed"]
+c.cw: 67.15625
+c.disp3: *******
+c.cw2: 32.59375
+d: [false,"150"]
+d2: true
+d.ins: ["50",false]
+d.ins1: ["50",false]
+d3: ["abc",false]
+d4: false
+e: true
+e2: false
+e3: false
+e4: true
+e5: false
+f: false
+f.ins: "ab" c=2 s=2,2 '' len=2 u=true r=false
+f1: false
+f.insq: "ab" c=2 s=2,2 '' len=2 u=true r=false
+f.insx: "abx" c=3 s=3,3 '' len=3 u=true r=false
+f2: true
+m: "-" c=0 s=0,0 '' len=5 u=false r=false
+m.disp: ["__-__",false,"99-99;_",5]
+m12: "12-" c=5 s=5,5 '' len=5 u=false r=false
+m.disp12: ["12-__",false]
+m34: "12-34" c=5 s=5,5 '' len=5 u=true r=false
+m.disp34: ["12-34",true]
+m1234: "12-34" c=5 s=5,5 '' len=5 u=false r=false
+m.acc: true
+m.rem: "2-34" c=5 s=5,5 '' len=5 u=true r=false
+m.disp rem: _2-34
+m2: "ABC-FF" c=0 s=0,0 '' len=6 u=false r=false
+m2.disp: ["ABC-FF",true]
+em: "abcd" c=4 s=4,4 '' len=4 u=false r=false
+em.ins: abcd
+em2: "ab" c=2 s=2,2 '' len=2 u=false r=false
+em6: "a1234b" c=6 s=6,6 '' len=6 u=true r=false
+em.def: 32767
+w: [137,45,52.75,45,45]
+w.c: 26.5,30,1,15
+w.at: 12
+w.p2r: 8.7,15,1,15
+ne: ["","x",0]
+ne: "x" c=1 s=1,1 '' len=1 u=false r=false
+emp: [0,15,0,15,true,true,false,false,false,true,true,false,false,"#000000","#000080","#ffffff",0,0,0,1,32,0,0,false]
+emp.c: 0,0,1,15

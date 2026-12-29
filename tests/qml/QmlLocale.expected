@@ -1,0 +1,51 @@
+C: string C ; string . ; string , ; string AM ; string PM ; string % ; string - ; string + ; string 0 ; string e ; number 1 ; 1,2,3,4,5 ; number 0 ; number 0 ; string  ; string  ; string  ; C ; number 1
+C fmt: dddd, d MMMM yyyy # HH:mm:ss t # dddd, d MMMM yyyy HH:mm:ss t ## d MM yyyy # HH:mm # d MM yyyy HH:mm ## d MM yyyy # HH:mm # d MM yyyy HH:mm
+C cur: string  ; string  ; string  a, b, c / a, b / a
+C names: Monday,Sunday,Sunday,May,Monday,May ## Mon,Sun,Sun,May,Mon,May ## 1,7,7,5,M,M
+C date: Sunday, 9 March 2025 # 9 03 2025 # 9 03 2025 # 07:05 # 9 03 2025 07:05 # Sunday 9 March # Sun Mar # Sunday, 9 March 2025
+C num: 1234567.89 # 1234.5 # 1234 # 1234.5 # 1234.500 # -1234 # 12.50 # 12.50X # 120.56 KiB
+en_US: string en_US ; string . ; string , ; string AM ; string PM ; string % ; string - ; string + ; string 0 ; string E ; number 0 ; 1,2,3,4,5 ; number 1 ; number 0 ; string American English ; string United States ; string United States ; en-Latn-US,en-US,en-Latn,en ; number 0
+en_US fmt: dddd, MMMM d, yyyy # h:mm:ss Ap tttt # dddd, MMMM d, yyyy h:mm:ss Ap tttt ## M/d/yy # h:mm Ap # M/d/yy h:mm Ap ## M/d/yy # h:mm Ap # M/d/yy h:mm Ap
+en_US cur: string USD ; string $ ; string US Dollar a, b, and c / a and b / a
+en_US names: Monday,Sunday,Sunday,May,Monday,May ## Mon,Sun,Sun,May,Mon,May ## M,S,S,M,M,M
+en_US date: Sunday, March 9, 2025 # 3/9/25 # 3/9/25 # 7:05 AM # 3/9/25 7:05 AM # Sunday 9 March # Sun Mar # Sunday, March 9, 2025
+en_US num: 1,234,567.89 # 1,234.5 # 1,234 # 1,234.5 # 1,234.500 # -1,234 # $12.50 # X12.50 # 120.56 KiB
+it_IT: string it_IT ; string , ; string . ; string AM ; string PM ; string % ; string - ; string + ; string 0 ; string E ; number 1 ; 1,2,3,4,5 ; number 0 ; number 0 ; string italiano ; string Italia ; string Italia ; it-Latn-IT,it-IT,it-Latn,it ; number 0
+it_IT fmt: dddd d MMMM yyyy # HH:mm:ss tttt # dddd d MMMM yyyy HH:mm:ss tttt ## dd/MM/yy # HH:mm # dd/MM/yy HH:mm ## dd/MM/yy # HH:mm # dd/MM/yy HH:mm
+it_IT cur: string EUR ; string € ; string euro a, b e c / a e b / a
+it_IT names: lunedì,domenica,domenica,maggio,lunedì,maggio ## lun,dom,dom,mag,lun,mag ## L,D,D,M,L,M
+it_IT date: domenica 9 marzo 2025 # 09/03/25 # 09/03/25 # 07:05 # 09/03/25 07:05 # domenica 9 marzo # dom mar # domenica 9 marzo 2025
+it_IT num: 1.234.567,89 # 1234,5 # 1234 # 1234,5 # 1234,500 # -1234 # 12,50 € # 12,50 X # 120,56 KiB
+de_DE: string de_DE ; string , ; string . ; string AM ; string PM ; string % ; string - ; string + ; string 0 ; string E ; number 1 ; 1,2,3,4,5 ; number 0 ; number 0 ; string Deutsch ; string Deutschland ; string Deutschland ; de-Latn-DE,de-DE,de-Latn,de ; number 0
+de_DE fmt: dddd, d. MMMM yyyy # HH:mm:ss tttt # dddd, d. MMMM yyyy HH:mm:ss tttt ## dd.MM.yy # HH:mm # dd.MM.yy HH:mm ## dd.MM.yy # HH:mm # dd.MM.yy HH:mm
+de_DE cur: string EUR ; string € ; string Euro a, b und c / a und b / a
+de_DE names: Montag,Sonntag,Sonntag,Mai,Montag,Mai ## Mo.,So.,So.,Mai,Mo,Mai ## M,S,S,M,M,M
+de_DE date: Sonntag, 9. März 2025 # 09.03.25 # 09.03.25 # 07:05 # 09.03.25 07:05 # Sonntag 9 März # So. März # Sonntag, 9. März 2025
+de_DE num: 1.234.567,89 # 1.234,5 # 1.234 # 1.234,5 # 1.234,500 # -1.234 # 12,50 € # 12,50 X # 120,56 KiB
+xx_YY: string C ; string . ; string , ; string AM ; string PM ; string % ; string - ; string + ; string 0 ; string e ; number 1 ; 1,2,3,4,5 ; number 0 ; number 0 ; string  ; string  ; string  ; C ; number 1
+xx_YY fmt: dddd, d MMMM yyyy # HH:mm:ss t # dddd, d MMMM yyyy HH:mm:ss t ## d MM yyyy # HH:mm # d MM yyyy HH:mm ## d MM yyyy # HH:mm # d MM yyyy HH:mm
+xx_YY cur: string  ; string  ; string  a, b, c / a, b / a
+xx_YY names: Monday,Sunday,Sunday,May,Monday,May ## Mon,Sun,Sun,May,Mon,May ## 1,7,7,5,M,M
+xx_YY date: Sunday, 9 March 2025 # 9 03 2025 # 9 03 2025 # 07:05 # 9 03 2025 07:05 # Sunday 9 March # Sun Mar # Sunday, 9 March 2025
+xx_YY num: 1234567.89 # 1234.5 # 1234 # 1234.5 # 1234.500 # -1234 # 12.50 # 12.50X # 120.56 KiB
+it: string it_IT ; string , ; string . ; string AM ; string PM ; string % ; string - ; string + ; string 0 ; string E ; number 1 ; 1,2,3,4,5 ; number 0 ; number 0 ; string italiano ; string Italia ; string Italia ; it-Latn-IT,it-IT,it-Latn,it ; number 0
+it fmt: dddd d MMMM yyyy # HH:mm:ss tttt # dddd d MMMM yyyy HH:mm:ss tttt ## dd/MM/yy # HH:mm # dd/MM/yy HH:mm ## dd/MM/yy # HH:mm # dd/MM/yy HH:mm
+it cur: string EUR ; string € ; string euro a, b e c / a e b / a
+it names: lunedì,domenica,domenica,maggio,lunedì,maggio ## lun,dom,dom,mag,lun,mag ## L,D,D,M,L,M
+it date: domenica 9 marzo 2025 # 09/03/25 # 09/03/25 # 07:05 # 09/03/25 07:05 # domenica 9 marzo # dom mar # domenica 9 marzo 2025
+it num: 1.234.567,89 # 1234,5 # 1234 # 1234,5 # 1234,500 # -1234 # 12,50 € # 12,50 X # 120,56 KiB
+ru_RU: string ru_RU ; string , ; string   ; string AM ; string PM ; string % ; string - ; string + ; string 0 ; string E ; number 1 ; 1,2,3,4,5 ; number 0 ; number 0 ; string русский ; string Россия ; string Россия ; ru-Cyrl-RU,ru-RU,ru-Cyrl,ru ; number 0
+ru_RU fmt: dddd, d MMMM yyyy 'г'. # HH:mm:ss tttt # dddd, d MMMM yyyy 'г'. HH:mm:ss tttt ## dd.MM.yyyy # HH:mm # dd.MM.yyyy HH:mm ## dd.MM.yyyy # HH:mm # dd.MM.yyyy HH:mm
+ru_RU cur: string RUB ; string ₽ ; string российский рубль a, b и c / a и b / a
+ru_RU names: понедельник,воскресенье,воскресенье,мая,понедельник,май ## пн,вс,вс,мая,пн,май ## П,В,В,М,П,М
+ru_RU date: воскресенье, 9 марта 2025 г. # 09.03.2025 # 09.03.2025 # 07:05 # 09.03.2025 07:05 # воскресенье 9 марта # вс мар. # воскресенье, 9 марта 2025 г.
+ru_RU num: 1 234 567,89 # 1 234,5 # 1 234 # 1 234,5 # 1 234,500 # -1 234 # 12,50 ₽ # 12,50 X # 120,56 KiB
+he_IL: string he_IL ; string . ; string , ; string AM ; string PM ; string % ; string ‎- ; string ‎+ ; string 0 ; string E ; number 0 ; 1,2,3,4,0 ; number 0 ; number 1 ; string עברית ; string ישראל ; string ישראל ; he-Hebr-IL,he-IL,he-Hebr,he ; number 0
+he_IL fmt: dddd, d בMMMM yyyy # H:mm:ss tttt # dddd, d בMMMM yyyy H:mm:ss tttt ## d.M.yyyy # H:mm # d.M.yyyy H:mm ## d.M.yyyy # H:mm # d.M.yyyy H:mm
+he_IL cur: string ILS ; string ₪ ; string שקל חדש a, b וc / a וb / a
+he_IL names: יום שני,יום ראשון,יום ראשון,מאי,יום שני,מאי ## יום ב׳,יום א׳,יום א׳,מאי,יום ב׳,מאי ## ב׳,א׳,א׳,5,ב׳,5
+he_IL date: יום ראשון, 9 במרץ 2025 # 9.3.2025 # 9.3.2025 # 7:05 # 9.3.2025 7:05 # יום ראשון 9 מרץ # יום א׳ מרץ # יום ראשון, 9 במרץ 2025
+he_IL num: 1,234,567.89 # 1,234.5 # 1,234 # 1,234.5 # 1,234.500 # ‎-1,234 # ‏12.50 ‏₪ # ‏12.50 ‏X # 120.56 KiB
+LongFormat=0 ShortFormat=1 NarrowFormat=2 MetricSystem=0 ImperialSystem=1 ImperialUSSystem=1 ImperialUKSystem=2 Sunday=0 Monday=1 Saturday=6 CurrencyIsoCode=0 CurrencySymbol=1 CurrencyDisplayName=2 DataSizeIecFormat=0 DataSizeTraditionalFormat=2 DataSizeSIFormat=3 DefaultNumberOptions=0 OmitGroupSeparator=1 RejectGroupSeparator=2
+function string
+number 1234.5

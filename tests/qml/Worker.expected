@@ -1,0 +1,18 @@
+at start false false
+ready true
+{op: string sum, value: number 4999950000, count: number 1}
+{op: string kinds, list: string number,number,string,boolean,null,undefined,number,number,date,regexp,array,object, back: [number 1, number 0.5, string éz, boolean true, object null, undefined, number NaN, number -Infinity, date 86400000, re /a+/gi, [number 1, [number 2]], {a: {b: []}}]}
+number 5
+string text
+object null
+undefined
+[number 1, number 2]
+{}
+many true
+{op: string env, text: string object,function,object,object,undefined,undefined}
+ready false
+source WorkerOther.js
+ready true
+string second number x
+module 42
+count 3000

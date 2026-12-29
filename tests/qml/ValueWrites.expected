@@ -1,0 +1,31 @@
+QPointF(0, 0) | QSizeF(-1, -1) | QRectF(0, 0, 0, 0) | QVector2D(0, 0) | QVector3D(0, 0, 0) | QVector4D(0, 0, 0, 0) | QQuaternion(1, 0, 0, 0)
+QMatrix4x4(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1)
+Invalid Date | true | false
+QPointF(3, 4) | QSizeF(5, 6) | QRectF(1, 2, 3, 4) | QVector3D(1, 2, 3) | QVector2D(1, 2) | QVector4D(1, 2, 3, 4) | QQuaternion(1, 2, 3, 4)
+QPointF(5, 0) | 5 | QPointF(5, 0) | 1
+QPointF(7, 8) | 7 | QPointF(7, 8) | 2
+2
+QPointF(7, 9) | QPointF(7, 9) | 3
+QPointF(100, 4) | QPointF(3, 4)
+QRectF(0, 0, 50, 0) | 50
+2
+{"x":1,"y":2,"width":3,"height":4,"left":1,"right":4,"top":2,"bottom":6}
+{"x":3,"y":4}
+{"width":5,"height":6}
+{"x":1,"y":2,"z":3}
+x,y,width,height,left,right,top,bottom | true | true | object | undefined
+QPointF(1, 2)
+undefined | throws
+null | ok
+number | throws
+bad text | throws
+size | ok
+text | ok
+QPointF(8, 9)
+unknown | ok
+left | throws
+QRectF(1, 1, 1, 1)
+true
+0
+2.5
+false | true

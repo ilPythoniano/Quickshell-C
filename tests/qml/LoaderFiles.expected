@@ -1,0 +1,12 @@
+own 11 part 2 again 2
+text ared bblue
+shared 1,2 3
+chain <x4>
+self undefined
+map new
+inline plain plain
+deep deep
+enums 1,7,7,0,1,0
+singleton 2
+Error: Invalid attempt to destroy() an indestructible object
+tools 8 10

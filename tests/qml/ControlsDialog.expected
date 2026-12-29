@@ -1,0 +1,28 @@
+b0 implicitWidth=12 implicitHeight=34 width=12 height=34 padding=6 spacing=6 count=0 position=1 alignment=2 standardButtons=0 buttonLayout=0
+b1 implicitWidth=364.83 implicitHeight=36 width=400 height=36 padding=6 spacing=6 count=4
+Restore Defaults 0,0 95x24; Save 101,0 80x24; Own 187,0 80x24; Close 273,0 80x24
+b2 implicitWidth=178 implicitHeight=36 width=400 height=36 padding=6 spacing=6 count=2
+OK 0,0 191x24; Cancel 197,0 191x24
+b3 implicitWidth=1568.83 implicitHeight=36 width=400 height=36 padding=6 spacing=6 count=18
+Reset 0,0 80x24; Restore Defaults 86,0 95x24; Yes 187,0 80x24; Yes to All 273,0 80x24; OK 359,0 80x24; Save 445,0 80x24; Save All 531,0 80x24; Open 617,0 80x24; Retry 703,0 80x24; Ignore 789,0 80x24; Discard 875,0 80x24; No 961,0 80x24; No to All 1047,0 80x24; Abort 1133,0 80x24; Close 1219,0 80x24; Cancel 1305,0 80x24; Apply 1391,0 80x24; Help 1477,0 80x24
+save: clicked Save, accepted
+own: clicked Restore Defaults, reset, clicked Own
+null
+true
+3
+2
+d0 implicitWidth=12 implicitHeight=12 width=12 height=12 padding=6 spacing=0 title= standardButtons=0 result=0 visible=false modal=false
+d1 implicitWidth=178 implicitHeight=135 width=178 height=135 padding=6 spacing=0 title=Title standardButtons=4195328 result=0 visible=true modal=false focus=true closePolicy=17 implicitHeaderWidth=37.34 implicitHeaderHeight=27 implicitFooterWidth=178 implicitFooterHeight=36 contentWidth=150 contentHeight=60 contentItem.x=6 contentItem.y=33 contentItem.width=166 contentItem.height=60 header.width=178 footer.width=178 footer.y=99
+d2 implicitWidth=522 implicitHeight=48 width=522 height=48 padding=6 spacing=0 title= standardButtons=125911040 result=0 visible=true modal=false focus=true closePolicy=17 implicitHeaderWidth=0 implicitHeaderHeight=0 implicitFooterWidth=522 implicitFooterHeight=36 contentWidth=0 contentHeight=0 contentItem.x=6 contentItem.y=6 contentItem.width=510 contentItem.height=0 header.width=522 footer.width=522 footer.y=12
+d3 implicitWidth=50 implicitHeight=80 width=300 height=200 padding=6 spacing=4 title= standardButtons=0 result=0 visible=true modal=false focus=true closePolicy=17 implicitHeaderWidth=50 implicitHeaderHeight=30 implicitFooterWidth=50 implicitFooterHeight=20 contentWidth=10 contentHeight=10 contentItem.x=6 contentItem.y=40 contentItem.width=288 contentItem.height=130 header.width=300 footer.width=300 footer.y=180
+r1 width=150 height=60
+d2: applied, reset, discarded, help
+d2 visible=false
+d2 visible=false result=1
+ok: yes, accepted 1true, hide, closed
+closed: 
+d1 visible=false result=1
+reject: rejected 0, hide, closed
+d1 result=7
+seven: hide, closed
+1,0,0,1,8,-1

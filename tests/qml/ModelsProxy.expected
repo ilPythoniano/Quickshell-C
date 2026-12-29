@@ -1,0 +1,35 @@
+a: B2:0,é:1,a:2,b10:3,b1:4
+x: true,false,false,2,0,0,2147483647,true,0,1,false,false,false,-1
+desc: b1:0,b10:1,a:2,é:3,B2:4
+n+name: B2:0,é:1,a:2,b1:3,b10:4
+name: B2:0,a:1,b1:2,b10:3,é:4
+prio: B2:0,a:1,b1:2,b10:3,é:4
+prio2: B2:0,é:1,a:2,b1:3,b10:4
+none: b10:0,B2:1,a:2,é:3,b1:4
+f: b10:0,B2:1,a:2,é:3,b1:4
+vf: b10:0,a:1,é:2
+inv: B2:0,b1:1
+number3: b10:0,b1:1
+string3: b10:0,b1:1
+number3.4: 
+string3.0: b10:0,b1:1
+booleantrue: B2:0,é:1
+stringx: 
+objectnull: b10:0,B2:1,a:2,é:3,b1:4
+on number1: b10:0,a:1,é:2
+on number0: B2:0,b1:1
+on number2: 
+on stringfalse: B2:0,b1:1
+nope: 
+norole: b10:0,B2:1,a:2,é:3,b1:4
+min: b10:0,a:1,b1:2
+max: a:0
+rinv: b10:0,B2:1,é:2,b1:3
+re: b10:0,b1:1
+re: b10:0,B2:1,b1:2
+fn: B2:0,é:1,a:2,b10:3,b1:4
+dir: B2:0,é:1,a:2,b10:3,b1:4
+invalidate: b10:0,b1:1,a:2,B2:3,é:4
+any: B2:0,a:1
+en: 10:0,9:1,a:2,b02:3,b1:4,b10:5,B2:6,e:7,é:8,Z:9
+num: 9:0,10:1,a:2,b1:3,b02:4,B2:5,b10:6,e:7,é:8,Z:9

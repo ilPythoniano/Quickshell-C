@@ -1,0 +1,96 @@
+early started
+early run true
+completed early.running=true z=2 va=true x=5 vb=false
+a started r=true
+a running=true
+v=1
+a stopped r=false
+a running=false
+a finished r=false
+v=5
+a started r=true
+a running=true
+a stopped r=false
+a running=false
+v=1
+a started r=true
+a running=true
+a paused=true
+true true
+a paused=false
+a stopped r=false
+a running=false
+a started r=true
+a running=true
+true false
+a paused=true
+a paused=false
+a stopped r=false
+a running=false
+false false
+a0 started r=true
+a0 stopped r=false
+a0 running=false
+a0 finished r=false
+v=7
+a3 started r=true
+a3 running=true
+a3 v=1 true
+a3 running=false
+a3 false
+a3 running=true
+a3 again true
+a3 v=1 true
+cs 5
+cs end 4.999999999999999
+ci 3
+cc #bf7f007f
+cp #9f087f
+cp #9f077e
+ra 360
+ra 360
+ra 180
+ra 180
+seq started r=true
+s1
+s2 v=42
+seq running=true
+after start v=42
+s3 v=50
+seq stopped r=false
+seq running=false
+seq finished r=false
+v=50
+par started r=true
+ps
+par running=true
+pc.running false
+par stopped r=false
+par running=false
+par finished r=false
+v=3 x=9
+empty started r=true
+empty stopped r=false
+empty running=false
+empty finished r=false
+os started r=true
+e
+os stopped r=false
+os running=false
+os finished r=false
+ba true
+q=1 t=5 true q
+q=1
+q=1 true
+true
+ba false
+q 9
+q=9
+ba true
+ba false
+q 11
+q=11 false
+w=4
+a started r=true
+a running=true
+loops0 true v=3

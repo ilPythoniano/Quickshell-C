@@ -1,0 +1,7 @@
+# comment
+module maps
+singleton Only 1.0 Single.qml # trailing
+Thing 1.0 Old.qml
+Thing 1.10 New.qml
+Thing 1.2 Old.qml
+Tools 1.0 tools.js

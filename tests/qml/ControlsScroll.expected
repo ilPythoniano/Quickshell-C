@@ -1,0 +1,40 @@
+one implicitWidth=300 implicitHeight=400 padding=0 contentWidth=300 contentHeight=400 availableWidth=100 contentItem.width=100 contentItem.height=80
+inner x=0 width=300 height=400
+one vertical orientation=2 x=90 y=0 width=10 height=80 size=0.2 position=0.25 policy=0 visible=true
+one horizontal orientation=1 x=0 y=70 width=100 height=10 size=0.33 position=0 policy=0 visible=true
+list implicitWidth=0 implicitHeight=200 padding=0 contentWidth=-1 contentHeight=200 availableWidth=100 contentItem.width=100 contentItem.height=80
+list used true
+list vertical orientation=2 x=90 y=0 width=10 height=80 size=0.4 position=0.25 policy=0 visible=true
+list horizontal orientation=1 x=0 y=70 width=100 height=10 size=1 position=0 policy=0 visible=true
+flick implicitWidth=224 implicitHeight=234 padding=7 contentWidth=210 contentHeight=220 availableWidth=210 contentItem.width=210 contentItem.height=220
+flick vertical orientation=2 x=214 y=7 width=10 height=220 size=1 position=0 policy=0 visible=true
+flick horizontal orientation=1 x=7 y=224 width=210 height=10 size=1 position=0 policy=0 visible=true
+column implicitWidth=40 implicitHeight=300 padding=0 contentWidth=40 contentHeight=300 availableWidth=100 contentItem.width=100 contentItem.height=80
+column vertical orientation=2 x=90 y=0 width=10 height=80 size=0.27 position=0 policy=0 visible=true
+column horizontal orientation=1 x=0 y=70 width=100 height=10 size=1 position=0 policy=0 visible=true
+sized implicitWidth=500 implicitHeight=600 padding=0 contentWidth=500 contentHeight=600 availableWidth=100 contentItem.width=100 contentItem.height=80 contentItem.contentWidth=500
+sized vertical orientation=2 x=90 y=0 width=10 height=80 size=0.13 position=0 policy=1 visible=false
+sized horizontal orientation=1 x=0 y=70 width=100 height=10 size=0.2 position=0 policy=2 visible=true
+user bar vertical orientation=2 x=0 y=0 width=10 height=10 size=0.27 position=0.37 policy=2 visible=true
+user bar horizontal orientation=1 x=0 y=70 width=100 height=10 size=1 position=0 policy=0 visible=true
+text width=120 height=162
+text view implicitHeight=500 contentWidth=120 contentHeight=162
+wrapped width=100 height=200
+defaults 700 10000 false
+tip false Hello 50 10000
+shared text=Hello visible=false
+parent true
+own implicitWidth=39.56 implicitHeight=27 padding=6 margins=6 closePolicy=26 delay=100 timeout=150 visible=false modal=false
+own soon visible=false
+big implicitWidth=82 implicitHeight=50
+icon implicitWidth=39.56 implicitHeight=27 icon.width=30 icon.color=#ff0000 display=1
+host late true
+shown x=30.22 y=-30 implicitWidth=39.56 implicitHeight=27
+own late x=30.22 y=-30 visible=true opened=true log=o
+slow late false
+slow soon false
+slow on true 
+own end visible=false log=oc
+slow end false
+host false
+host off false

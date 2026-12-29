@@ -1,0 +1,45 @@
+state A x=10
+script A x=100
+init: x=100 w=10 y=1 n=7 s=a
+d.x 0 z
+k2: x=100 w=10 y=1 n=7 s=a
+state B x=100
+B completed
+B: x=20 w=10 y=1 n=3 s=b
+by 50
+B k3: x=30 w=15 y=1 n=3 s=b
+state  x=30
+none: x=30 w=10 y=1 n=3 s=a
+k4: x=40 w=10 y=1 n=3 s=a
+state C x=40
+script A x=100
+C: x=100 w=77 y=1 n=7 s=a
+state D x=100
+D: x=4000 w=77 y=1 n=3 s=a
+D5: x=4000 w=77 y=1 n=3 s=a
+state zz x=4000
+zz: x=50 w=77 y=1 n=3 s=a
+state  x=50
+none: x=50 w=77 y=1 n=3 s=a
+state A x=50
+script A x=100
+A+x: x=3 w=77 y=1 n=7 s=a
+state  x=3
+back: x=50 w=77 y=1 n=3 s=a
+k6: x=60 w=77 y=1 n=3 s=a
+sg p
+sg q
+sg 
+h0: a=0 b=0 c=0 #ff0000 false
+tr running true
+on start: a=5 b=0 c=0 #ff0000 true
+k7: a=5 b=0 c=0 #ff0000 true
+tr running false
+off: a=5 b=0 c=0 #ff0000 false
+none: a=0 b=0 c=0 #ff0000 false
+tr running true
+on: a=5 b=0 c=0 #ff0000 true
+tr running false
+tr running true
+rev: a=2.4999999999999996 b=0 c=0 #ff0000 true
+e.x 5

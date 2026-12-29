@@ -1,0 +1,18 @@
+static: ok
+property: ok
+row: Error: Invalid attempt to destroy() an indestructible object
+loaded: Error: Invalid attempt to destroy() an indestructible object
+instance: Error: Invalid attempt to destroy() an indestructible object
+model: ok
+content: ok
+background: ok
+component: ok
+kid: ok
+inner: ok
+made: ok
+string: ok
+data: ok
+gone static
+gone kid
+gone inner
+gone made

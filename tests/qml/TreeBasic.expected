@@ -1,0 +1,38 @@
+tr: [2,2,0,1,0,1,80,40,0,0,200,200,0,0]
+ c: "0 0 0 40 20 0,0,a,true,false,true,0,true"
+ c: "0 1 40 40 20 0,1,1,false,false,true,0,true"
+ c: "1 0 0 40 20 1,0,b,true,false,false,0,true"
+ c: "1 1 40 40 20 1,1,5,false,false,false,0,true"
+exf: [4,2,0,1,0,3,80,80,0,0,200,200,0,0]
+ c: "0 0 0 40 20 0,0,a,true,true,true,0,true"
+ c: "1 0 0 40 20 1,0,a1,true,false,false,1,true"
+ c: "2 0 0 40 20 2,0,a2,true,false,true,1,true"
+ c: "3 0 0 40 20 3,0,b,true,false,false,0,true"
+d: [1,true,false]
+ c: "0 0 0 40 20 0,0,a,true,true,true,0,true"
+ c: "0 1 40 40 20 0,1,1,false,true,true,0,true"
+ c: "1 0 0 40 20 1,0,a1,true,false,false,1,true"
+ c: "1 1 40 40 20 1,1,2,false,false,false,1,true"
+ c: "2 0 0 40 20 2,0,a2,true,true,true,1,true"
+ c: "2 1 40 40 20 2,1,3,false,true,true,1,true"
+ c: "3 0 0 40 20 3,0,a21,true,false,false,2,true"
+ c: "3 1 40 40 20 3,1,4,false,false,false,2,true"
+ c: "4 0 0 40 20 4,0,b,true,false,false,0,true"
+ c: "4 1 40 40 20 4,1,5,false,false,false,0,true"
+co: [2,2,0,1,0,1,80,40,0,0,200,200,0,0]
+re: [5,2,0,1,0,4,80,100,0,0,200,200,0,0]
+cr: [2,2,0,1,0,1,80,40,0,0,200,200,0,0]
+tg: [4,2,0,1,0,3,80,80,0,0,200,200,0,0]
+tg1: [4,2,0,1,0,3,80,80,0,0,200,200,0,0]
+evs: ["ex01","ex-1-1","co0false","ex01","co-1true","ex01","ex11"]
+ti: [0,1,"a2",4,1,2]
+ c: "0 0 0 40 20 0,0,a,true,true,true,0,true"
+ c: "1 0 0 40 20 1,0,a1,true,false,false,1,true"
+ c: "2 0 0 40 20 2,0,a2,true,true,true,1,true"
+ c: "3 0 0 40 20 3,0,a21,true,false,false,2,true"
+ c: "4 0 0 40 20 4,0,b,true,false,true,0,true"
+ c: "5 0 0 40 20 5,0,c,true,false,false,0,true"
+ c: "0 0 0 40 20 0,0,a,true,true,true,0,true"
+ c: "1 0 0 40 20 1,0,a2,true,true,true,1,true"
+ c: "2 0 0 40 20 2,0,a21,true,false,false,2,true"
+eti: [5,2,0,1,0,4,80,100,0,0,200,200,0,0]

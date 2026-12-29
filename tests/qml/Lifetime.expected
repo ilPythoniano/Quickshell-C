@@ -1,0 +1,8 @@
+none,false,none,0
+one,true,any,1
+one,true
+destroyed
+Invalid attempt to destroy() an indestructible object
+none,false,none,2,sel false,sel true
+5
+-1,null

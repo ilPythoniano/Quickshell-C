@@ -1,0 +1,26 @@
+open: m visible true
+again: 
+accept: m result 1 | m visible false | m rejected false 1
+shown: m visible true
+reject: m visible false | m rejected false 0
+close: m visible true | m visible false | m rejected false 0
+hide: m visible true | m visible false | m rejected false 0
+done: m visible true | m result 7 | m visible false | m rejected false 7
+not open: 
+OK: m visible true | clicked 1024 0 true | m result 1024 | m visible false | m accepted false 1024
+Yes: m visible true | clicked 16384 5 true | m result 16384 | m visible false | m accepted false 16384
+No: m visible true | clicked 65536 6 true | m result 65536 | m visible false | m rejected false 65536
+Help: m visible true | clicked 16777216 4 true | m result 16777216 | m visible false
+Discard: m visible true | clicked 8388608 2 true | m result 8388608 | m visible false
+Apply: m visible true | clicked 33554432 8 true | m result 33554432 | m visible false
+Reset: m visible true | clicked 67108864 7 true | m result 67108864 | m visible false
+Retry: m visible true | clicked 524288 0 true | m result 524288 | m visible false | m accepted false 524288
+Abort: m visible true | clicked 262144 1 true | m result 262144 | m visible false | m rejected false 262144
+accept after: m visible true | m result 1 | m visible false | m rejected false 1
+open: c visible true
+blue: color #0000ff
+accept: c result 1 | c visible false | c accepted false 1
+close #00ff00: c visible true | color #00ff00 | c visible false | c rejected false 0
+Cancel: c visible true | c visible false | c rejected false 0
+OK: c visible true | c result 1 | c visible false | c accepted false 1
+#00ff00

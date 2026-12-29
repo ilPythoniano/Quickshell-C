@@ -1,0 +1,7 @@
+build/
+build-*/
+__pycache__/
+# written by tools/parity/run.sh
+tools/parity/*.txt
+tools/parity/*.md
+guides/

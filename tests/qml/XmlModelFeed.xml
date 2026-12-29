@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE rss [<!ENTITY never "used"> <!ELEMENT x ANY>]>
+<!-- a feed -->
+<rss version="2" xmlns:n="urn:n"><channel>
+<title>Chan</title>
+<item id="1" n:k="ns"><title lang="it">  One &amp; &#65;&#x20AC; two </title><link href="http://a/1?x&amp;y"/><d><![CDATA[<b>raw</b>]]> tail</d><sub><a>x</a><b w="9">y</b></sub><title>Second</title></item>
+<other/><item id="2"><title/><d>pre<b>bold</b>post</d>direct text</item>
+<item><n:title>pfx</n:title><v k="1">one</v><v>two</v></item>
+<item id="4"><sub><a>1</a><a>2</a></sub><sub><a>3</a></sub><item id="in"><title>nested</title></item></item>
+</channel><channel><item id="5"><title>chan2</title></item></channel><item id="è"/></rss>

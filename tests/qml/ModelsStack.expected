@@ -1,0 +1,4 @@
+start 0falsetruefalse 1truetruetrue 2falsetruefalse 3falsetruefalse -1falsefalsetrue
+3 0falsetruefalse 1falsetruefalse 2falsetruefalse 3truetruetrue -1falsefalsetrue
+bfalse,ctrue
+0,2,2,1,2

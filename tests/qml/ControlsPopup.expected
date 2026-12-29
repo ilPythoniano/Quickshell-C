@@ -1,0 +1,14 @@
+defaults false,false,false,false,false,17,6,-1,true,true
+enums 0,1,2,4,8,16
+implicit 62,42,62,42,50,20,20,90
+start true,true,186,96
+open: aboutToShow true; visible true; opened true true
+at 116,85 y 29
+moved 146,85
+close: aboutToHide true; visible false; closed false false
+sized 12,56,108,120,40
+bound true,true
+leaving true,false
+bar 14,2,13.04,10,12.88
+left false,false
+again true

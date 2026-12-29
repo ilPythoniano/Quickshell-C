@@ -1,0 +1,43 @@
+n number 5 <- string "5"
+yes boolean true <- string "true"
+s string "héllo, \"w\"; =\\ x\n\tend " <- string "héllo, \"w\"; =\\ x\n\tend "
+at string "@home" <- string "@home"
+empty string "" <- string ""
+list object ["a","b,c",""] <- object ["a","b,c",""]
+one object ["only"] <- object ["only"]
+nums object ["1","2.5","true"] <- object ["1","2.5","true"]
+none number 5 <- undefined undefined
+undef number 4 <- undefined undefined
+nul number 3 <- object null
+obj object {"k":1,"l":[1,"é"],"z":{"q":"x"}} <- object {"k":1,"l":[1,"é"],"z":{"q":"x"}}
+pt object {"x":1.5,"y":-2} <- object {"x":1.5,"y":-2}
+sz object {"width":3,"height":4} <- object {"width":3,"height":4}
+rc rect 1,2,3.25,4 <- rect 1,2,3.25,4
+dt date 2024,1,29,12,30,15,250 <- date 2024,1,29,12,30,15,250
+two object [[1,2],{"a":1},"@z","date 2024,1,29,0,0,0,0","1e+10","-0.5"] <- object [[1,2],{"a":1},"@z","date 2024,1,29,0,0,0,0","1e+10","-0.5"]
+a1 number 100000 <- string "1e+05"
+a4 number 0.00015 <- string "0.00015"
+r7 number 1e+300 <- string "1e+300"
+r9 number null <- string "inf"
+r6 number 7 <- string "123456789.5"
+i1 string "4294967296" <- string "4294967296"
+ls object ["a"] <- string "a"
+nulz string "a\u0000b" <- string "a\u0000b"
+emo string "€😀\u0001f" <- string "€😀\u0001f"
+strs object ["",""] <- object ["",""]
+x1 string "@Variant(é4)" <- string "@Variant(é4)"
+arr0 object [[],"é"] <- object [[],"é"]
+z_é number 2 <- string "2"
+c #80123456 #80123456 sp string " x" v3 QVector3D(1, 2, 3) vk QVector2D(1, 2) QQuaternion(1, 2, 3, 4)
+e.yes number 3
+e.n boolean true
+e.r6 string "123456789.5"
+e.x2 number 2
+e.s boolean true
+e.a2 string "10000"
+e.list object ["a","b,c",""]
+e.obj string "o"
+e.num string "1.5"
+e.pt string "p"
+e 1 #0000ff
+groups 11string "1"string "1"string "1"string "v 1"string "3"object [1]string "1"undefined undefined

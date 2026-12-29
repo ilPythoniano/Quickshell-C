@@ -1,0 +1,99 @@
+// What differs from Qt on purpose (redirects) is tested in test_net.c.
+// XMLHttpRequest against the server of test_net.c; @PORT@ is filled in. Also runs on real Qt (tools/xhr-oracle.sh).
+import QtQml
+QtObject {
+	id: root
+	property var results: []
+	property var logs: []
+	readonly property string base: "http://127.0.0.1:@PORT@"
+	function tidy(s) { return JSON.stringify(s).split("@PORT@").join("PORT"); }
+	function attempt(f) { try { return f(); } catch (e) { return "throws " + e.message + "/" + e.code; } }
+	// Repeated LOADING notifications depend on timing and are folded.
+	function seq(name, method, path, o) {
+		o = o || {};
+		const x = new XMLHttpRequest(), l = [name];
+		logs.push(l);
+		x.onreadystatechange = function() {
+			const s = x.readyState + ":" + attempt(() => x.status) + ":" + attempt(() => x.statusText);
+			if (l[l.length - 1] !== s) l.push(s);
+			if (o.at) o.at(x, l);
+			if (x.readyState === 4 && !o.quiet) l.push(x.responseText.length + " chars", x.responseURL);
+		};
+		if (o.type !== undefined) x.responseType = o.type;
+		x.open(method, path[0] === "/" ? base + path : path);
+		for (const h in (o.headers || {})) x.setRequestHeader(h, o.headers[h]);
+		const sent = attempt(() => o.body !== undefined ? x.send(o.body) : x.send());
+		if (sent !== undefined) l.push(sent);
+		if (o.after) o.after(x, l);
+		return x;
+	}
+	function echoed(x, l) {
+		if (x.readyState !== 4) return;
+		const t = x.responseText.split("\r\n").filter(s => !/^(host|accept|accept-language|accept-encoding|connection|priority|http2-settings|upgrade):/i.test(s));
+		t.sort();
+		l.push(t.join("|").toLowerCase());
+	}
+	function note(name, f) { logs.push([name, attempt(f)]); }
+	Component.onCompleted: {
+		seq("ok", "GET", "/ok");
+		seq("lower-case method", "get", "/ok");
+		seq("404", "GET", "/404");
+		seq("500", "GET", "/500");
+		seq("401", "GET", "/401");
+		seq("empty", "GET", "/empty");
+		seq("204", "GET", "/204");
+		seq("head", "HEAD", "/ok");
+		seq("truncated", "GET", "/trunc");
+		seq("refused", "GET", "http://127.0.0.1:1/");
+		seq("scheme", "GET", "nosuch://x/");
+		seq("chunked", "GET", "/chunked");
+		seq("slow", "GET", "/slow");
+		seq("url at each state", "GET", "/ok", {quiet: true, at: (x, l) => l.push(x.responseURL)});
+		seq("post", "POST", "/echo", {quiet: true, body: "h\u00e9llo", at: echoed});
+		seq("post typed", "POST", "/echo", {quiet: true, body: "{}", headers: {"Content-Type": "application/json"}, at: echoed});
+		seq("post charset", "POST", "/echo", {quiet: true, body: "{}", headers: {"Content-Type": "text/x; charset=latin1"}, at: echoed});
+		seq("post nothing", "POST", "/echo", {quiet: true, at: echoed});
+		seq("put", "PUT", "/echo", {quiet: true, body: "x", at: echoed});
+		seq("delete", "DELETE", "/echo", {quiet: true, at: echoed});
+		seq("headers", "GET", "/echo", {quiet: true, headers: {"X-A": "1", "Cookie": "c=1", "Referer": "r", "Sec-X": "1", "Proxy-X": "1", "User-Agent": "me", "Via": "v"}, at: echoed});
+		seq("response headers", "GET", "/ok", {quiet: true, at: (x, l) => {
+			if (x.readyState === 4) l.push(x.getResponseHeader("X-ONE"), x.getResponseHeader("x-two"), x.getResponseHeader("none"), x.getResponseHeader("set-cookie"),
+				x.getAllResponseHeaders().split("\r\n").filter(s => /^x-/.test(s)).join("|"));
+		}});
+		// Not at 2: that crashes Qt.
+		for (const s of [1, 3, 4]) seq("abort at " + s, "GET", "/ok", {quiet: true, at: (x, l) => {
+			if (x.readyState !== s || l.done) return;
+			l.done = true;
+			attempt(() => x.abort());
+			l.push("after " + x.readyState);
+		}, after: (x, l) => l.push("sent " + x.readyState)});
+		seq("abort after send", "GET", "/ok", {quiet: true, after: (x, l) => { x.abort(); l.push("now " + x.readyState + " " + attempt(() => x.status)); }});
+		seq("send twice", "GET", "/ok", {quiet: true, after: (x, l) => l.push(attempt(() => x.send()), attempt(() => x.setRequestHeader("a", "b")))});
+		seq("again when done", "GET", "/ok", {quiet: true, at: (x, l) => {
+			if (x.readyState !== 4 || l.done) return;
+			l.done = true;
+			x.open("GET", base + "/404");
+			x.send();
+		}});
+		for (const t of ["", "text", "json", "arraybuffer", "bogus"]) for (const u of ["/json", "/ok"]) seq("type " + t + " " + u, "GET", u, {type: t, quiet: true, at: (x, l) => {
+			if (x.readyState !== 4) return;
+			const r = attempt(() => x.response);
+			l.push(attempt(() => x.responseType), typeof r, r instanceof ArrayBuffer ? "bytes " + r.byteLength : r);
+		}});
+		note("fresh state", () => new XMLHttpRequest().readyState);
+		note("fresh status", () => new XMLHttpRequest().status);
+		note("fresh text", () => [new XMLHttpRequest().responseText, new XMLHttpRequest().response, new XMLHttpRequest().responseType, new XMLHttpRequest().responseXML, new XMLHttpRequest().responseURL]);
+		note("fresh header", () => new XMLHttpRequest().getResponseHeader("a"));
+		note("fresh headers", () => new XMLHttpRequest().getAllResponseHeaders());
+		note("fresh send", () => new XMLHttpRequest().send());
+		note("fresh setRequestHeader", () => new XMLHttpRequest().setRequestHeader("a", "b"));
+		note("fresh abort", () => { const x = new XMLHttpRequest(); x.abort(); return x.readyState; });
+		note("open arguments", () => new XMLHttpRequest().open("GET"));
+		note("open method", () => new XMLHttpRequest().open("TRACE", base));
+		note("constants", () => [XMLHttpRequest.UNSENT, XMLHttpRequest.OPENED, XMLHttpRequest.HEADERS_RECEIVED, XMLHttpRequest.LOADING, XMLHttpRequest.DONE, new XMLHttpRequest().DONE]);
+		note("handler", () => typeof new XMLHttpRequest().onreadystatechange);
+		const f = seq("file", "GET", Qt.resolvedUrl("nothing.txt").toString());
+		note("file state", () => f.readyState);
+	}
+	property Timer t: Timer { interval: 1200; running: true; onTriggered: root.results = root.logs.map(l => root.tidy(l)) }
+}

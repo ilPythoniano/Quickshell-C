@@ -1,0 +1,23 @@
+early undefined undefinedstring "def"
+now number 1number 1number 3undefined undefineddate 2024,1,29,0,0,0,0object null#0000ff
+sync undefined undefined
+n number 5
+yes boolean true
+s string "héllo, \"w\"; =\\ x\n\tend "
+list object ["a","b,c",""]
+one object ["only"]
+nums object [1,2.5,true]
+none object []
+obj object {"k":1,"l":[1,"é"],"z":{"q":"x"}}
+undef undefined undefined
+nul object null
+pt object {"x":1.5,"y":-2}
+sz object {"width":3,"height":4}
+dt date 2024,1,29,12,30,15,250
+two object [[1,2],{"a":1},"@z","date 2024,1,29,0,0,0,0",10000000000,-0.5]
+i1 number 4294967296
+ls object ["a"]
+nulz string "a\u0000b"
+emo string "€😀\u0001f"
+r6 number 123456789.5
+r12 number 123456789012345680000

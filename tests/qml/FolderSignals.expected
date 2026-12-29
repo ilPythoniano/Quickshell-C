@@ -1,0 +1,6 @@
+s2, c1, f sub, s1, sub 1 1
+missing, c0, s0, now gone00, gone 0 0
+other, now folder00, s2, c12, f folder, s1, folder 12 1
+filter, s2, c4, s1, folder 4 1
+replace, now sub41, s2, c0, f sub, s1, sub 0 1
+empty, s0, now 00[],  0 0

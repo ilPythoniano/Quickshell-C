@@ -1,0 +1,22 @@
+d true,true,,false,false,1,0,0,0,0,-2,-2,-1,false,0,0,0,0
+sp ,,false,false,1,0,0,0,0,-2,0,-2,0
+s true,false,,,0
+c 10,10,0,-2,-2
+run true;cur one;cur two;finb 3;run false;fin false0
+a false,0
+b false,3
+c 1
+c 3
+c 0
+c 2
+e true,true
+e true,false
+e false,false
+e true
+g 0
+g 10,40
+g -1,40
+g true,true,0
+s two
+cur three;cur one
+s one,one

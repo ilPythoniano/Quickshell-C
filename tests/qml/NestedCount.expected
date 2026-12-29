@@ -1,0 +1,43 @@
+m made 0 1
+m 1 1
+m made 0 2
+m 2 2
+m made 2 3
+m 3 3
+m removed 1
+m removed 1
+m 1 1
+m removed 0
+m 0 0
+k made 1
+k made 2
+k made 3
+k after 3
+k 3
+k after 3
+k 3
+k after 3
+k 3
+k rows 3 children 3
+e made 1
+e 1
+e made 2
+e 2
+e removed 1
+e 1
+t made 1
+t 1
+t made 2
+t 2
+t removed 1
+t 1
+t removed 0
+t 0
+n 4 count 4 children 4 last true
+x made 2
+x made 2
+x 2
+x removed 2
+x removed 2
+x made 1
+x 1

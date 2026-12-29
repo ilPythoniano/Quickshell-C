@@ -1,0 +1,199 @@
+sys.running b false
+sys.paused b false
+sys.empty b true
+sys.start f
+sys.stop f
+sys.restart f
+sys.pause f
+sys.resume f
+sys.reset f
+sys2.running b true
+sys2.paused b false
+sys2.empty b true
+em.system o
+em.group s 
+em.shape null
+em.enabled b false
+em.startTime n 0
+em.emitRate n 10
+em.lifeSpan n 1000
+em.lifeSpanVariation n 0
+em.maximumEmitted n -1
+em.size n 16
+em.endSize n -1
+em.sizeVariation n 0
+em.velocity o
+em.acceleration o
+em.velocityFromMovement n 0
+em.burst f
+em.pulse f
+em.width n 0
+em.height n 0
+tr.group s 
+tr.shape null
+tr.enabled b false
+tr.startTime n 0
+tr.emitRate n 10
+tr.lifeSpan n 1000
+tr.lifeSpanVariation n 0
+tr.maximumEmitted n -1
+tr.size n 16
+tr.endSize n -1
+tr.sizeVariation n 0
+tr.velocity o
+tr.acceleration o
+tr.velocityFromMovement n 0
+tr.burst f
+tr.pulse f
+tr.width n 0
+tr.height n 0
+tr.follow s 
+tr.emitRatePerParticle n 0
+tr.emitShape null
+tr.emitHeight n 0
+tr.emitWidth n 0
+ip.system o
+ip.groups l 2
+ip.source url 
+ip.sprites l 0
+ip.status n 0
+ip.colorTable url 
+ip.sizeTable url 
+ip.opacityTable url 
+ip.colorVariation n 0
+ip.redVariation n 0
+ip.greenVariation n 0
+ip.blueVariation n 0
+ip.alpha n 1
+ip.alphaVariation n 0
+ip.rotation n 0
+ip.rotationVariation n 0
+ip.rotationVelocity n 0
+ip.rotationVelocityVariation n 0
+ip.autoRotation b false
+ip.xVector null
+ip.yVector null
+ip.spritesInterpolate b true
+ip.entryEffect n 1
+ip.color #000000
+itp.groups l 1
+itp.fade b true
+itp.delegate null
+itp.freeze f
+itp.unfreeze f
+itp.take f
+itp.give f
+age.system o
+age.groups l 0
+age.whenCollidingWith l 0
+age.enabled b true
+age.once b false
+age.shape o
+age.lifeLeft n 0
+age.advancePosition b true
+att.groups l 0
+att.whenCollidingWith l 0
+att.enabled b true
+att.once b false
+att.shape o
+att.strength n 0
+att.pointX n 0
+att.pointY n 0
+att.affectedParameter n 1
+att.proportionalToDistance n 1
+fr.groups l 0
+fr.whenCollidingWith l 0
+fr.enabled b true
+fr.once b false
+fr.shape o
+fr.factor n 0
+fr.threshold n 0
+gr.groups l 0
+gr.whenCollidingWith l 0
+gr.enabled b true
+gr.once b false
+gr.shape o
+gr.magnitude n -10
+gr.acceleration n -10
+gr.angle n 90
+tu.groups l 0
+tu.whenCollidingWith l 0
+tu.enabled b true
+tu.once b false
+tu.shape o
+tu.strength n 10
+tu.noiseSource url 
+wa.groups l 0
+wa.whenCollidingWith l 0
+wa.enabled b true
+wa.once b false
+wa.shape o
+wa.pace n 0
+wa.xVariance n 0
+wa.yVariance n 0
+wa.affectedParameter n 1
+gg.groups l 0
+gg.whenCollidingWith l 0
+gg.enabled b true
+gg.once b false
+gg.shape o
+gg.goalState s 
+gg.jump b false
+sg.groups l 0
+sg.whenCollidingWith l 0
+sg.enabled b true
+sg.once b false
+sg.shape o
+sg.goalState s 
+sg.jump b false
+sg.systemStates b false
+af.groups l 0
+af.whenCollidingWith l 0
+af.enabled b true
+af.once b false
+af.shape o
+af.relative b true
+af.position o
+af.velocity o
+af.acceleration o
+pg.system o
+pg.name s pg
+pg.duration n -1
+pg.durationVariation n 0
+pg.randomStart b false
+pg.to o
+pd.x n 0
+pd.y n 0
+pd.xVariation n 0
+pd.yVariation n 0
+ad.angle n 0
+ad.magnitude n 0
+ad.angleVariation n 0
+ad.magnitudeVariation n 0
+td.targetX n 0
+td.targetY n 0
+td.targetItem null
+td.targetVariation n 0
+td.proportionalMagnitude b false
+td.magnitude n 0
+td.magnitudeVariation n 0
+cd.directions l 2
+es.fill b true
+rs.fill b true
+ls.mirrored b false
+ms.source url 
+g2.magnitude n 30
+g2.acceleration n 30
+g3.magnitude n 12
+g3.acceleration n 12
+enums 600000 -2 0 1 2 3 0 1 2 0 1 2 3 4 0 1 2 0 1 2
+groups ["x","y"]["solo"]
+no system null
+system true
+ip #ff0000 0.5 0.25
+em 4 2.5 600000
+paused truetrue
+resumed falsetrue
+stopped falsefalse
+restarted falsetrue44
+pg other{"a":1,"b":2}

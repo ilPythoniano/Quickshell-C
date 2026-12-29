@@ -1,0 +1,22 @@
+aged: 1 0 0
+angle: 0 0 0 50 3 4
+burst at: 33 44 0 0 0 0
+ellipse: true
+first: 4 30 40 0 0 0.5 20 10 1 1 0 false false
+infinite: 7
+item: 10 5 100 0 0 0
+line: true
+mid: 4 false 2 0,37,true,1,true 10,37,true,1,true 20,37,true,1,true 30,37,true,1,true
+prop: 0 0 60 80 0 0
+rect: true
+startTime: true
+sum: 0 0 12 6 0 0
+target: 10 0 6 8 0 0
+delegates 4 4 0 false true
+grav 1 true 0 true
+fric 1 true 0
+attr 1 true
+set 1 7 8
+landed 2 3
+end 1 4
+flow true cap true pulse true trail true 0 falsefalsetrue

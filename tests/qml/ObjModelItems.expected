@@ -1,0 +1,18 @@
+start a0 b1 c2 | a@0 b@20 c@50 n3 h70
+index 2 parent true children 3
+append a0 b1 c2 e3 | 4
+insert a0 f1 b2 c3 e4
+log: +3e,count4,+1f,count5
+move f0 b1 a2 c3 e4 c3
+move2 c0 e1 f2 b3 a4 c0
+log: 
+remove c0 f1 b2 a3 alive e idx -1
+log: -1e,count4
+outside null
+placed c@0 f@20 b@40 a@70
+list 2 z 40 y20
+swapped 2 old alive atrue 4
+list2 4 c 90
+list3 2 b 50 b0 a1
+cleared 0 0 0 a
+log: -3a,-2b,-1f,-0c,+0z,+1y,count2,-0z,-0y

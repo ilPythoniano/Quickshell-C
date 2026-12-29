@@ -1,0 +1,7 @@
+en_US=en_US|0|1|0|0|1,2,3,4,5|Monday|Sun|January|American English
+it_IT=it_IT|1|0|0|0|1,2,3,4,5|lunedì|dom|gennaio|italiano
+de_DE=de_DE|1|0|0|0|1,2,3,4,5|Montag|So|Januar|Deutsch
+C=C|1|0|0|1|1,2,3,4,5|Monday|Sun|January|
+enums=0|1|6|0|1|1|2|119|75|248
+easing=1
+policy=0|1|1|1|2|2|5|1|4|32|undefined|undefined|true

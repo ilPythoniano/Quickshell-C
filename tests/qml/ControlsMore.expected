@@ -1,0 +1,38 @@
+switch implicitWidth=85.56 implicitHeight=28 padding=6 spacing=6 checked=false checkable=true position=0 visualPosition=0 indicator.x=6 indicator.y=6 indicator.width=40 indicator.height=16 contentItem.x=6 contentItem.width=73.56
+switch on checked=true position=1 visualPosition=1 n=1
+switch toggle checked=false n=1
+switch bare implicitWidth=58 implicitHeight=28 checked=true position=1 indicator.x=9
+bound checked=false
+switch own implicitWidth=112 implicitHeight=50 indicator.width=60 implicitIndicatorWidth=60 contentItem.width=100 background.height=50
+progress implicitWidth=120 implicitHeight=24 padding=0 spacing=0 position=0.4 visualPosition=0.4 indeterminate=false contentItem.width=200 contentItem.height=24 background.width=200
+progress over value=20 position=1
+indeterminate indeterminate=true position=0 from=0 to=1 value=0
+reverse position=0.75 value=0.25
+progress own implicitWidth=306 implicitHeight=15 contentItem.x=3 contentItem.width=300 value=1 position=1
+radio implicitWidth=59.56 implicitHeight=27 padding=6 spacing=6 autoExclusive=true indicator.x=6 indicator.y=6.5 indicator.width=14 contentItem.width=47.56
+radio bare implicitWidth=32 implicitHeight=27
+start true,false,true,false,true,false n 0 0 0
+r2 false,true,true,false,true,false n 0 11 0
+again false,true,true,false,true,false n 0 21 0
+r3 false,true,false,false,true,false n 0 21 0
+set r1 true,false,false,false,true,false n 0 21 0
+toggle r1 false,false,false,false,true,false n 0 21 0
+alone false,false,false,true,true,false n 0 21 0
+g2 false,false,false,true,false,true n 0 21 1
+group true 2 1
+g1 false,false,false,true,true,false n 0 21 1
+group truefalse
+free 2 1 true
+free 2 true true
+pane implicitWidth=68 implicitHeight=58 padding=9 spacing=0 contentWidth=50 contentHeight=40 implicitContentWidth=50
+pane2 implicitWidth=10 implicitHeight=25 contentItem.x=5 contentItem.y=20 availableWidth=90
+inner width=90 height=65
+pane3 implicitWidth=80 implicitHeight=62 contentItem.width=62 contentWidth=33
+pane4 implicitWidth=138 implicitHeight=48
+frame implicitWidth=58 implicitHeight=58 padding=9 spacing=0 contentWidth=40
+tool implicitWidth=39.56 implicitHeight=27 padding=6 spacing=6 flat=false background.visible=false contentItem.width=27.56
+tool bare implicitWidth=20 implicitHeight=20
+round implicitWidth=32 implicitHeight=32 padding=6 spacing=6 radius=16 flat=false
+round2 radius=20 implicitWidth=32 implicitHeight=32
+round3 radius=5 background.visible=false
+button bare implicitWidth=80 implicitHeight=24

@@ -1,0 +1,62 @@
+a1 text=One checkable=false checked=false enabled=true icon.name=none
+b1 text=One checkable=false checked=false enabled=true icon.name=none
+b2 text=Own checkable=true checked=false enabled=true icon.name=
+b3 text=Two checkable=true checked=false enabled=true icon.name=
+b4 text=G2 checkable=true checked=false enabled=true icon.name=
+b1 click: a1 One, b1
+a1 trigger: a1 null, b1
+b2 click: a2 toggled true, a2
+a2 checked=true
+b3 checked=true
+a2 trigger: a2 toggled false, a2
+b2 checked=false
+a2 toggle: a2 toggled true
+b2 checked=true
+b2 enabled=false
+disabled: 
+b2 text=Own
+b3 text=Zwei
+b3 none text=
+ag exclusive=true enabled=true checkedAction.text=G1
+3
+g2: group G2
+ag checkedAction.text=G2
+g1 checked=false
+b4 checked=true
+ag checkedAction.text=G3
+g2 checked=false
+g3 again: group G3
+g3 checked=true
+b4 enabled=false
+Hello,Act,-,Check,Sub,Zwei
+
+r0,r1,r2,last
+menu count=6 title=M currentIndex=-1 cascade=true overlap=2 margins=0 padding=1 visible=false implicitWidth=200 focus=true modal=false dim=false
+m0 count=0 implicitWidth=200 implicitHeight=20
+Act,true,true,true,true,true
+lone implicitWidth=200 implicitHeight=27 padding=6 spacing=6 highlighted=false checkable=false indicator.x=6 indicator.y=6.5 contentItem.implicitWidth=27.56 subMenu=null menu=null
+lone2 implicitWidth=200 implicitHeight=52 padding=6 spacing=6 highlighted=false checkable=false indicator.x=0 indicator.y=0 contentItem.implicitWidth=20 subMenu=null menu=null
+pop implicitWidth=12 implicitHeight=12 contentWidth=120 contentHeight=30
+pop2 implicitWidth=52 implicitHeight=42 contentWidth=40 contentHeight=30
+ab autoRepeat=false autoRepeatDelay=300 autoRepeatInterval=100 pressX=0 pressY=0 action=null
+popup: opened
+later: 
+menu visible=true opened=true x=20 y=30 width=200 height=140 currentIndex=-1 contentItem.width=198
+m1 x=0 y=0 width=198 height=27 highlighted=false
+sep y=54 width=198 height=3
+m2 y=57 width=198 height=27 implicitHeight=27
+m1 highlighted=true
+800,600,true
+Hello,more,Act,-,Check,Sub,Zwei,more
+more,Act,-,Check,Sub,Zwei,more
+Act,-,Check,Sub,Zwei,more
+more
+Act,-,Check,Zwei,more,One
+menu x=7 y=8
+m2: closed
+m2 checked=true
+end: 
+wide x=5 y=6 width=200 height=29
+rep count=4 height=110
+menu visible=false currentIndex=-1
+dismiss: 

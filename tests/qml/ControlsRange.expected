@@ -1,0 +1,49 @@
+busy implicitWidth=40 implicitHeight=40 width=40 height=40 padding=6 running=true contentItem.opacity=1 contentItem.width=28
+busy2 implicitWidth=23 implicitHeight=24 width=23 height=24 padding=6 running=false contentItem.width=11
+rs implicitWidth=160 implicitHeight=13 width=160 height=13 padding=0 from=0 to=1 stepSize=0 snapMode=0 live=true horizontal=true vertical=false first.value=0 second.value=1 first.position=0 second.position=1 first.visualPosition=0 second.visualPosition=1 first.handle.x=0 first.handle.y=0 second.handle.x=147 second.handle.y=0 first.implicitHandleWidth=13 first.pressed=false availableWidth=160 background.x=0 background.y=4 background.width=160 background.height=5 n=0
+rs2 implicitWidth=160 implicitHeight=13 width=213 height=40 padding=0 from=10 to=20 stepSize=2 snapMode=0 live=true horizontal=true vertical=false first.value=12 second.value=17 first.position=0.2 second.position=0.7 first.visualPosition=0.2 second.visualPosition=0.7 first.handle.x=40 first.handle.y=14 second.handle.x=140 second.handle.y=14 first.implicitHandleWidth=13 first.pressed=false availableWidth=213 background.x=0 background.y=17.5 background.width=213 background.height=5
+rs3 implicitWidth=13 implicitHeight=160 width=13 height=160 padding=0 from=0 to=10 stepSize=0 snapMode=0 live=true horizontal=false vertical=true first.value=5 second.value=5 first.position=0.5 second.position=0.5 first.visualPosition=0.5 second.visualPosition=0.5 first.handle.x=0 first.handle.y=74 second.handle.x=0 second.handle.y=74 first.implicitHandleWidth=13 first.pressed=false availableWidth=13 background.x=4 background.y=0 background.width=5 background.height=160
+rs4 implicitWidth=160 implicitHeight=13 width=160 height=13 padding=0 from=10 to=0 stepSize=0 snapMode=0 live=true horizontal=true vertical=false first.value=9 second.value=3 first.position=0.1 second.position=0.7 first.visualPosition=0.1 second.visualPosition=0.7 first.handle.x=15 first.handle.y=0 second.handle.x=103 second.handle.y=0 first.implicitHandleWidth=13 first.pressed=false availableWidth=160 background.x=0 background.y=4 background.width=160 background.height=5
+rs5 implicitWidth=50 implicitHeight=36 width=100 height=36 padding=3 from=0 to=1 stepSize=0 snapMode=0 live=true horizontal=true vertical=false first.value=0 second.value=1 first.position=0 second.position=1 first.visualPosition=0 second.visualPosition=1 first.handle.x=0 first.handle.y=0 second.handle.x=0 second.handle.y=0 first.implicitHandleWidth=20 first.pressed=false availableWidth=94 background.x=0 background.y=0 background.width=100 background.height=36
+rs6 implicitWidth=160 implicitHeight=13 width=160 height=13 padding=0 from=0 to=100 stepSize=0 snapMode=0 live=true horizontal=true vertical=false first.value=0 second.value=100 first.position=0 second.position=1 first.visualPosition=0 second.visualPosition=1 first.handle.x=0 first.handle.y=0 second.handle.x=147 second.handle.y=0 first.implicitHandleWidth=13 first.pressed=false availableWidth=160 background.x=0 background.y=4 background.width=160 background.height=5
+rs2+ vertical=false first.value=14 second.value=17 first.position=0.4 second.position=0.7 first.visualPosition=0.4 second.visualPosition=0.7 first.handle.x=80 first.handle.y=14 second.handle.x=140 second.handle.y=14 first.implicitHandleWidth=13 first.pressed=false availableWidth=213 background.x=0 background.y=17.5 background.width=213 background.height=5
+rs2++ first.value=17 second.value=17
+rs2 set first.value=11 second.value=11
+rs set first.value=0.4 second.value=0.4
+rs to first.value=0.3 second.value=0.3
+di implicitWidth=100 implicitHeight=100 width=100 height=100 padding=0 from=0 to=1 value=0 position=0 angle=-140 startAngle=-140 endAngle=140 stepSize=0 snapMode=0 inputMode=0 wrap=false live=true pressed=false handle.width=14.29
+di2 implicitWidth=100 implicitHeight=100 width=100 height=100 padding=0 from=10 to=20 value=15 position=0.5 angle=0 startAngle=-140 endAngle=140 stepSize=3 snapMode=0 inputMode=0 wrap=false live=true pressed=false
+di3 implicitWidth=100 implicitHeight=100 width=100 height=100 padding=0 from=0 to=1 value=1 position=1 angle=140 startAngle=-140 endAngle=140 stepSize=0.25 snapMode=0 inputMode=0 wrap=true live=true pressed=false
+di4 implicitWidth=44 implicitHeight=33 width=44 height=33 padding=0 from=0 to=1 value=1 position=1 angle=90 startAngle=0 endAngle=90 stepSize=0 snapMode=0 inputMode=0 wrap=false live=true pressed=false handle.width=7 handle.height=9
+di2+ value=20 angle=140 n=0
+di3+ value=1 n=0
+di- value=0
+di4- value=0.9
+di3- value=0.75 n=0
+di2 set value=20
+de implicitWidth=80 implicitHeight=27 width=80 height=27 padding=6 checked=false checkable=true progress=0 delay=100 n=0 implicitContentWidth=27.56
+de2 implicitWidth=80 implicitHeight=27 width=80 height=27 padding=6 delay=300 progress=0 implicitContentHeight=15
+de3 checked=false progress=0 n=0
+de click checked=false
+cd implicitWidth=100 implicitHeight=27 width=100 height=27 padding=6 checked=false checkable=true text=Hello spacing=6 implicitIndicatorWidth=14 implicitContentWidth=47.56 implicitContentHeight=15 highlighted=false indicator.x=80 indicator.y=6.5 autoExclusive=false tristate=false checkState=0
+cd1 implicitWidth=100 implicitHeight=26 width=200 height=26 padding=6 checked=false checkable=true text= spacing=6 implicitIndicatorWidth=14 implicitContentWidth=20 implicitContentHeight=0 highlighted=false indicator.x=180 indicator.y=6 autoExclusive=false tristate=true checkState=1
+cd2 implicitWidth=105.56 implicitHeight=42 width=105.56 height=42 padding=6 checked=false checkable=true text=Hello spacing=6 implicitIndicatorWidth=60 implicitContentWidth=93.56 implicitContentHeight=15 highlighted=false indicator.x=0 indicator.y=0 autoExclusive=false
+cd1 click checked=true checkState=2
+rd implicitWidth=100 implicitHeight=27 width=100 height=27 padding=6 checked=true checkable=true text=Hello spacing=6 implicitIndicatorWidth=14 implicitContentWidth=47.56 implicitContentHeight=15 highlighted=false indicator.x=80 indicator.y=6.5 autoExclusive=true
+rd2 implicitWidth=100 implicitHeight=27 width=150 height=27 padding=6 checked=false checkable=true text=Hello spacing=6 implicitIndicatorWidth=14 implicitContentWidth=47.56 implicitContentHeight=15 highlighted=true indicator.x=130 indicator.y=6.5 autoExclusive=true
+rd click checked=false
+sd implicitWidth=100 implicitHeight=28 width=100 height=28 padding=6 checked=true checkable=true text=Hello spacing=6 implicitIndicatorWidth=40 implicitContentWidth=73.56 implicitContentHeight=15 highlighted=false indicator.x=54 indicator.y=6 autoExclusive=false position=1 visualPosition=1
+sd2 implicitWidth=100 implicitHeight=28 width=200 height=28 padding=6 checked=false checkable=true text= spacing=6 implicitIndicatorWidth=40 implicitContentWidth=46 implicitContentHeight=0 highlighted=false indicator.x=80 indicator.y=6 autoExclusive=false position=0
+pi implicitWidth=34 implicitHeight=14 width=34 height=14 padding=4 spacing=4 count=3 currentIndex=1 interactive=false
+pi2 implicitWidth=58 implicitHeight=16 width=58 height=16 padding=4
+pi0 implicitWidth=8 implicitHeight=8 width=8 height=8 padding=4 currentIndex=0
+si implicitWidth=6 implicitHeight=6 width=6 height=50 padding=2 x=94 y=0 size=0.1 position=0.2 active=false orientation=2 horizontal=false vertical=true minimumSize=0 visualSize=0.1 visualPosition=0.2
+sh implicitWidth=6 implicitHeight=6 width=100 height=6 padding=2 x=0 y=44 size=0.5 position=0 active=false orientation=1 horizontal=true vertical=false minimumSize=0 visualSize=0.5 visualPosition=0
+s0 implicitWidth=6 implicitHeight=6 width=6 height=6 padding=2 x=0 y=0 size=0 position=0 active=false orientation=2 horizontal=false vertical=true minimumSize=0 visualSize=0 visualPosition=0
+c0 implicitWidth=120 implicitContentWidthPolicy=0
+c1 implicitWidth=178 implicitContentWidthPolicy=1
+c2 implicitWidth=178 implicitContentWidthPolicy=2
+c3 implicitWidth=120
+c1 short implicitWidth=120
+c2 short implicitWidth=178
+0,1,2,0,1,2,1,2

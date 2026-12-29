@@ -1,0 +1,9 @@
+handler root
+own root mine kid held root kid
+dotted root kid root
+optional root kid
+nested object,root
+script object object
+detached object object kid kid
+each object object
+in inner 

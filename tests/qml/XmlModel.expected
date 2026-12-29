@@ -1,0 +1,31 @@
+step 1 start 5 0Second view 5
+step 2 p1 s2/5/1 s1/5/1 view 5
+step 3 p1 s2/5/1 q c2 s1/2/1 view 2
+step 4  view 2
+step 5  view 2
+step 6 p1 s2/2/1 src c0 s1/0/1 view 0
+step 7 p1 s2/0/1 src p1 s2/0/1 q p1 s2/0/1 c1 s1/1/1 view 1
+step 8  view 1
+step 9 p1 s2/1/1 src c0 s0/0/1 view 0
+/rss/channel/item status 1 count 5 error [] q p1 s2/0/1 c5 s1/5/1
+  0["1","Second","","http://a/1?x&y","<b>raw</b> tail","x","9","","","ns"]
+  1["2","","","","preboldpost","","","","",""]
+  2["","pfx","","","","","","two","",""]
+  3["4","","","","","3","","","",""]
+  4["è","","","","","","","","",""]
+/rss/channel status 1 count 2 error [] q p1 s2/0/1 c2 s1/2/1
+  0["","Chan","","","","","","","",""]
+  1["","","","","","","","","",""]
+rss/channel status 2 count 0 error [] p1 s2/0/1
+//item status 1 count 0 error [] q p1 s2/0/1 s1/0/1
+/rss/item status 1 count 1 error [] q p1 s2/0/1 c1 s1/1/1
+  0["è","","","","","","","","",""]
+/RSS/channel/item status 1 count 0 error [] q p1 s2/0/1 s1/0/1
+/rss/*/item status 1 count 0 error [] q p1 s2/0/1 s1/0/1
+ status 2 count 0 error [] p1 s2/0/1
+bad 2
+  1|
+  2|2
+0,0,1,,,0
+,,,10,lang
+0,1,2,3

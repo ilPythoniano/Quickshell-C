@@ -1,0 +1,19 @@
+sm a0 b1 c2 v3 +0 +1 +2 loaded
+sm2 c0 a1 x2 -1 +2 v3
+sm3 10 21
+sm4 20 31 -0 +1 v2 true 5
+sm5 30 21 v2
+ll null false false
+ll2 7 true
+ll3 null false
+l2 9 true false l3 11
+pp 3 0 0 0 true
+ec 0.25 12.5
+et true true
+tw 0 1
+qs true false image://icon/foo image://icon/foo?fallback=bar true true 0 true
+app Uno c1 ["sh","-c","echo \"a b\" 100%%","q r","x y"] sub-two null one,sub-two
+act 1 Nuovo ["A","B"] false false
+dir true true
+ticks true
+late 

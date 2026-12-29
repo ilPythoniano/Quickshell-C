@@ -1,0 +1,55 @@
+bar implicitWidth=128.2 implicitHeight=21 padding=0 spacing=-1 count=3 currentIndex=0 position=0 contentWidth=128.2 contentHeight=21
+t1 x=0 y=0 width=126 height=21 implicitWidth=31.23 implicitHeight=21 leftPadding=4 topPadding=2 checked=true checkable=true autoExclusive=true TabBar.index=0
+t2 x=125 y=0 width=126 height=21 checked=false
+t3 x=250 y=0 width=50 height=21
+clicked currentIndex=1
+checked false,false,true
+back currentIndex=1
+current true
+made implicitWidth=104.41 implicitHeight=21 padding=0 spacing=-1 count=3 currentIndex=2
+checked truefalse null
+empty implicitWidth=0 implicitHeight=21 padding=0 spacing=-1 count=0 currentIndex=-1
+swipe implicitWidth=0 implicitHeight=0 padding=0 spacing=0 count=3 currentIndex=1 interactive=true orientation=1 horizontal=true contentWidth=0
+s1 width=100 height=80 SwipeView.index=0 SwipeView.isCurrentItem=false SwipeView.isPreviousItem=true
+s2 x=100 width=100 SwipeView.isCurrentItem=true
+bound currentIndex=2
+end currentIndex=2
+less currentIndex=1
+still bound currentIndex=0
+vertical implicitWidth=8 implicitHeight=8 padding=4 spacing=5 count=2 currentIndex=0
+second x=0 y=77 width=92 height=72
+added count=4
+removed count=3
+stack implicitWidth=0 implicitHeight=0 depth=1 busy=false empty=false
+page x=0 y=0 width=100 height=80 visible=true StackView.index=0 StackView.status=3
+push 2 two false false
+returned true false
+item 3 mine false false
+mine width=33 height=80 visible=true
+pop mine true false
+popped 2 two false false
+many 4 mine false false
+first 1 red false false
+last null
+same 1 red false false
+replace 1 new false false
+find 0
+all 1 mine false false
+clear 0 none true false
+stack empty depth=0 empty=true currentItem=null
+start busy=true depth=2
+spin implicitWidth=120 implicitHeight=24 value=0 from=0 to=99 stepSize=1 editable=false wrap=false displayText=0 leftPadding=4 rightPadding=20 topPadding=4 contentItem.width=96 up.indicator.x=103 up.indicator.y=1 up.indicator.height=11 down.indicator.y=12 up.pressed=false up.implicitIndicatorWidth=16
+low value=0
+up value=1 displayText=1 contentItem.text=1 n=0
+much value=99
+wrap implicitWidth=120 implicitHeight=24 value=5 from=-5 to=5 stepSize=3 editable=true wrap=true displayText=5
+wrapped value=-5 displayText=-5
+reverse implicitWidth=120 implicitHeight=24 value=4 from=10 to=0 stepSize=1 editable=false wrap=false displayText=4%
+reverse up value=3
+own implicitWidth=78 implicitHeight=45 value=0 from=0 to=99 stepSize=1 editable=false wrap=false displayText=0 rightPadding=34
+moving busy=true depth=2
+both true true
+moved busy=false depth=2
+both false true 1
+log +two.red.two+two.two-two+red.red-red+new+c.new-new.c-c+red.red
+slid 0 77

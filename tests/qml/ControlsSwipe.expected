@@ -1,0 +1,32 @@
+spin 0 99.99 0 1 2 false false 0.00 120 24 20 65536
+rounded 3.14 3.14 3.14
+no decimals 3 3
+four 3 3.0000
+values 0 2.67=2.67 1=1.00 1.11=1.11 0.13=0.13 100=100.00 2 0
+validator 0 2 2 0 10
+tenths 0,1 0,2 0,3 0,4 0,5 0,6 0,7 0,8 0,9 1,0 1,0 1,0 1
+back -1 -1,0
+wrap 1,234.568 2,234.568 3,234.568 4,234.568 0.000 1,000.000 5,000.000
+inverted 10 9 10
+own 2.5 m 2.5 m 0.5
+search [] find true 120 24 22 0 | 1 1 22 22 true | 97 1 22 22 false 
+given abc 22 22 true text abc
+typed xyz text xyz,edited,search
+not live xy text xy,edited
+selected xy 0 2 2
+emptied 177 false 0 text 
+sides 1 -1 true false
+start 0 false - - - content 6 188 background 0 200 
+left 1 true left:0:true:-2 - - content 86 188 background 80 200 completed,opened
+off 1 true off:0:true:-2 - - content 86 188 background 80 200 
+closed 0 false left:0:true:-2 - - content 6 188 background 0 200 closed
+right -1 true left:0:false:-2 right:140:true:-2 - content -54 188 background -60 200 completed,opened
+behind -1 true - - behind:0:true:-2 content -194 188 background -200 200 
+none 0 false - - - content 6 188 background 0 200 
+still right -1 true left:0:false:-2 right:240:true:-2 - content -54 288 background -60 300 
+set 0.4 true left:0:true:-2 right:240:false:-2 - content 38 288 background 32 300 
+bounded 1 true left:0:true:-2 right:240:false:-2 - content 86 288 background 80 300 
+closed 0 false left:0:true:-2 right:240:false:-2 - content 6 288 background 0 300 closed
+behind 0 false - - behind:0:true:-2 content 6 188 background 0 200 
+resized 0 false left:0:true:-2 right:90:false:-2 - content 6 138 background 0 150 
+heights 38 50
